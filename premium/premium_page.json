@@ -6,10 +6,10 @@
  "status": "coming_soon",
  "checkout_enabled": false,
  "email_capture_enabled": false,
- "price_status": "PROPOSED - pending owner approval; show prices only as 'Coming soon'",
+ "price_status": "APPROVED by the owner on 2026-12-27 19:22; still show every Premium tier as 'Coming soon' until the membership is listed",
  "hero_title": "BeQ Premium",
- "subtitle": "The full, early and deeper BeQ: weekly research briefs, the complete creator packs, and the full paper-trading league analytics.",
- "intro": "BeQ Premium is coming soon. The free hub stays free. Premium adds a weekly research brief, the full Hook Vault and Prompt Pack with monthly updates, early meme and clip packs, deeper quantum explainers and full paper-league analytics.",
+ "subtitle": "The full, early and deeper BeQ: weekly research briefs, a monthly strategy report, a private prompt and hook library, and full paper-league analytics.",
+ "intro": "BeQ Premium is coming soon. The free hub stays free. Premium adds a deeper weekly research brief, a monthly BeQ Strategy Report, a private prompt and hook library with monthly drops, full paper-league and investment analytics (education only), early access to every new product plus the $24 bundle, members-only meme and clip packs, and a quarterly deep-dive.",
  "tiers": [
   {
    "id": "free",
@@ -30,68 +30,67 @@
   {
    "id": "premium_monthly",
    "name": "Premium Monthly",
-   "price_label": "$9 / month",
-   "price_usd": 9,
+   "price_label": "$15 / month",
+   "price_usd": 15,
    "billing": "monthly",
    "badge": "Coming soon",
    "cta_label": "Coming soon",
    "cta_enabled": false,
    "cta_href": null,
-   "benefits_ref": "premium_benefits"
+   "benefits_ref": "premium_benefits",
+   "price_status": "APPROVED by the owner on 2026-12-27 19:22"
   },
   {
    "id": "premium_yearly",
    "name": "Premium Yearly",
-   "price_label": "$69 / year",
-   "price_usd": 69,
+   "price_label": "$129 / year",
+   "price_usd": 129,
    "billing": "yearly",
    "badge": "Coming soon",
    "highlight": "Best value",
-   "note": "About 36% less than paying monthly for a year",
+   "note": "About 28% less than paying monthly for a year",
    "cta_label": "Coming soon",
    "cta_enabled": false,
    "cta_href": null,
-   "benefits_ref": "premium_benefits"
-  },
-  {
-   "id": "founder_lifetime",
-   "name": "Founder Lifetime",
-   "price_label": "$149 once",
-   "price_usd": 149,
-   "billing": "one-time",
-   "badge": "Coming soon",
-   "optional": true,
-   "note": "Limited to the first 50 founders",
-   "cta_label": "Coming soon",
-   "cta_enabled": false,
-   "cta_href": null,
-   "benefits_ref": "premium_benefits"
+   "benefits_ref": "premium_benefits",
+   "price_status": "APPROVED by the owner on 2026-12-27 19:22"
   }
  ],
  "premium_benefits": [
   {
-   "title": "Weekly premium research brief",
-   "text": "The week's AI, tech and creator trends, top memes, paper-league stats and a quantum deep dive in one sourced brief."
+   "title": "Deeper weekly research brief",
+   "cadence": "Weekly",
+   "text": "Sourced AI, tech and creator trends with creator angles, where attention is moving, a market snapshot, hook lab results, league analytics and two quantum deep dives."
   },
   {
-   "title": "Full Hook Vault and Prompt Pack",
-   "text": "The complete BeQ Viral Hook Vault and AI Agent Prompt & Workflow Pack, with monthly updates."
+   "title": "Monthly BeQ Strategy Report",
+   "cadence": "Monthly",
+   "text": "One report on AI, crypto and markets education, and quantum: what changed and what it means."
   },
   {
-   "title": "Early meme and clip packs",
+   "title": "Private prompt and hook library",
+   "cadence": "Monthly drops",
+   "text": "The full Hook Vault and Prompt Pack, always updated, with a new drop every month."
+  },
+  {
+   "title": "Full paper-league and investment analytics",
+   "cadence": "Weekly",
+   "text": "Crypto, perps practice and stocks/ETF paper accounts: returns, drawdowns, backtests and strategy notes. Education only, no signals, no advice."
+  },
+  {
+   "title": "Early access and the $24 bundle included",
+   "cadence": "Every new product",
+   "text": "See every new BeQ product before public release, and get the $24 Creator Bundle included."
+  },
+  {
+   "title": "Members-only meme and clip packs",
+   "cadence": "Weekly",
    "text": "New BeQ meme and clip drafts before they appear publicly."
   },
   {
-   "title": "Full paper-trading league analytics",
-   "text": "Crypto, perps practice and stocks/ETF paper accounts: returns, drawdowns, backtests and strategy notes. Education only."
-  },
-  {
-   "title": "Quantum deep dives",
-   "text": "Longer, sourced explainers from the Quantum Top 50."
-  },
-  {
-   "title": "Premium newsletter",
-   "text": "The weekly brief delivered to members."
+   "title": "Quarterly deep-dive",
+   "cadence": "Quarterly",
+   "text": "A long, sourced deep-dive across quantum, AI and markets education."
   }
  ],
  "one_time_products": {
@@ -166,5 +165,28 @@
   "No email signup form, no newsletter form, no waitlist on this page.",
   "Show the disclaimers under the tier cards and in the footer of the page.",
   "Link Impressum and Privacy in the footer."
- ]
+ ],
+ "value_stack": {
+  "title": "Why Premium is worth it",
+  "included_products_value_usd": 51,
+  "included_products_note": "Hook Vault ($12) + Prompt Pack ($15) + Creator Bundle ($24), at their approved one-time prices.",
+  "comparison": [
+   {
+    "name": "Every",
+    "price_label": "$30 / month",
+    "url": "https://every.to/pricing"
+   },
+   {
+    "name": "The Rundown University Pro",
+    "price_label": "$29 / month",
+    "url": "https://app.therundown.ai/plans"
+   },
+   {
+    "name": "BeQ Premium",
+    "price_label": "$15 / month or $129 / year",
+    "url": null
+   }
+  ],
+  "text": "BeQ Premium costs about half of the $29–30 a month charged by established AI memberships, and includes $51 of BeQ products at their one-time prices."
+ }
 }
