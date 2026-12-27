@@ -1,0 +1,170 @@
+{
+ "schema": "beq-hub-page/v1",
+ "slug": "/premium",
+ "site": "https://beq-hub.apps.grok.bot",
+ "brand_tagline": "Cut the hype. Build the product.",
+ "status": "coming_soon",
+ "checkout_enabled": false,
+ "email_capture_enabled": false,
+ "price_status": "PROPOSED - pending owner approval; show prices only as 'Coming soon'",
+ "hero_title": "BeQ Premium",
+ "subtitle": "The full, early and deeper BeQ: weekly research briefs, the complete creator packs, and the full paper-trading league analytics.",
+ "intro": "BeQ Premium is coming soon. The free hub stays free. Premium adds a weekly research brief, the full Hook Vault and Prompt Pack with monthly updates, early meme and clip packs, deeper quantum explainers and full paper-league analytics.",
+ "tiers": [
+  {
+   "id": "free",
+   "name": "Free",
+   "price_label": "$0",
+   "billing": "",
+   "cta_label": "Explore the hub",
+   "cta_enabled": true,
+   "cta_href": "/",
+   "benefits": [
+    "All BeQ Hub pages",
+    "Quantum Top 50",
+    "Public memes",
+    "Paper-trading league leaderboard (fake money)",
+    "Free Hook Vault sample"
+   ]
+  },
+  {
+   "id": "premium_monthly",
+   "name": "Premium Monthly",
+   "price_label": "$9 / month",
+   "price_usd": 9,
+   "billing": "monthly",
+   "badge": "Coming soon",
+   "cta_label": "Coming soon",
+   "cta_enabled": false,
+   "cta_href": null,
+   "benefits_ref": "premium_benefits"
+  },
+  {
+   "id": "premium_yearly",
+   "name": "Premium Yearly",
+   "price_label": "$69 / year",
+   "price_usd": 69,
+   "billing": "yearly",
+   "badge": "Coming soon",
+   "highlight": "Best value",
+   "note": "About 36% less than paying monthly for a year",
+   "cta_label": "Coming soon",
+   "cta_enabled": false,
+   "cta_href": null,
+   "benefits_ref": "premium_benefits"
+  },
+  {
+   "id": "founder_lifetime",
+   "name": "Founder Lifetime",
+   "price_label": "$149 once",
+   "price_usd": 149,
+   "billing": "one-time",
+   "badge": "Coming soon",
+   "optional": true,
+   "note": "Limited to the first 50 founders",
+   "cta_label": "Coming soon",
+   "cta_enabled": false,
+   "cta_href": null,
+   "benefits_ref": "premium_benefits"
+  }
+ ],
+ "premium_benefits": [
+  {
+   "title": "Weekly premium research brief",
+   "text": "The week's AI, tech and creator trends, top memes, paper-league stats and a quantum deep dive in one sourced brief."
+  },
+  {
+   "title": "Full Hook Vault and Prompt Pack",
+   "text": "The complete BeQ Viral Hook Vault and AI Agent Prompt & Workflow Pack, with monthly updates."
+  },
+  {
+   "title": "Early meme and clip packs",
+   "text": "New BeQ meme and clip drafts before they appear publicly."
+  },
+  {
+   "title": "Full paper-trading league analytics",
+   "text": "Crypto, perps practice and stocks/ETF paper accounts: returns, drawdowns, backtests and strategy notes. Education only."
+  },
+  {
+   "title": "Quantum deep dives",
+   "text": "Longer, sourced explainers from the Quantum Top 50."
+  },
+  {
+   "title": "Premium newsletter",
+   "text": "The weekly brief delivered to members."
+  }
+ ],
+ "one_time_products": {
+  "title": "Prefer one-time downloads?",
+  "items": [
+   {
+    "name": "BeQ Viral Hook Vault",
+    "price_label": "$12",
+    "status": "Coming soon"
+   },
+   {
+    "name": "BeQ AI Agent Prompt & Workflow Pack",
+    "price_label": "$15",
+    "status": "Coming soon"
+   },
+   {
+    "name": "Creator Bundle",
+    "price_label": "$24",
+    "status": "Coming soon"
+   }
+  ]
+ },
+ "faq": [
+  {
+   "q": "When does Premium launch?",
+   "a": "Soon. Every Premium tier is marked Coming soon, and nothing can be bought on this page yet."
+  },
+  {
+   "q": "Does the free hub stay free?",
+   "a": "Yes. Premium only adds the full, early and deeper versions."
+  },
+  {
+   "q": "Does Premium include trading signals or financial advice?",
+   "a": "No. Paper-trading analytics and strategy notes are education only. BeQ never sells signals, promises returns or gives investment advice."
+  },
+  {
+   "q": "How will I get Premium content?",
+   "a": "Through the membership platform's member pages after purchase, once Premium is live."
+  },
+  {
+   "q": "Can I cancel?",
+   "a": "Monthly and yearly memberships can be cancelled; details will be in the terms before launch."
+  },
+  {
+   "q": "What about refunds and withdrawal rights?",
+   "a": "EU consumer withdrawal rights apply as described in the terms at launch."
+  }
+ ],
+ "disclaimers": [
+  "Education only, not financial advice. Paper-trading results use fake money and do not predict future results.",
+  "Education, not financial advice. Quantum stocks and tokens are highly speculative.",
+  "Prices are planned and may change before launch."
+ ],
+ "never_claim": [
+  "guaranteed returns",
+  "trading signals",
+  "financial advice",
+  "get rich"
+ ],
+ "legal_links": [
+  {
+   "label": "Impressum",
+   "href": "/impressum"
+  },
+  {
+   "label": "Privacy",
+   "href": "/privacy"
+  }
+ ],
+ "build_notes": [
+  "Render all Premium tiers with a 'Coming soon' badge and disabled buttons. No checkout links.",
+  "No email signup form, no newsletter form, no waitlist on this page.",
+  "Show the disclaimers under the tier cards and in the footer of the page.",
+  "Link Impressum and Privacy in the footer."
+ ]
+}
