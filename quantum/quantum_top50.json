@@ -1,0 +1,1253 @@
+{
+  "slug": "/quantum",
+  "site": "BeQ Hub",
+  "brand_tagline": "Cut the hype. Build the product.",
+  "hero_title": "The Quantum Hub: 50 Ideas That Matter",
+  "subtitle": "Quantum mechanics, computing, security, finance and the wealth principles that survive the hype.",
+  "intro": "Quantum technology is moving from physics labs into computing, security and finance, and the headlines often run ahead of the facts. This page collects the 50 most important ideas across quantum mechanics, quantum computing, post-quantum security, quantum finance, wealth and markets principles, and the quantum industry. Each entry explains the idea in plain English, says why it matters for building wealth, skills or a business, and links to sources you can check. Where claims are disputed or early, we say so. The goal is not to promise returns, but to help you understand what is real, what is coming and what is hype, and to build on solid ground.",
+  "disclaimer": "Education, not financial advice. Quantum stocks and tokens are highly speculative.",
+  "last_checked": "2026-12-27",
+  "categories": [
+    {
+      "name": "Quantum mechanics foundations",
+      "count": 10,
+      "entries": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    {
+      "name": "Quantum computing",
+      "count": 12,
+      "entries": [
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ]
+    },
+    {
+      "name": "Quantum and post-quantum security",
+      "count": 5,
+      "entries": [
+        23,
+        24,
+        25,
+        26,
+        27
+      ]
+    },
+    {
+      "name": "Quantum finance",
+      "count": 8,
+      "entries": [
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35
+      ]
+    },
+    {
+      "name": "Wealth and markets principles",
+      "count": 10,
+      "entries": [
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45
+      ]
+    },
+    {
+      "name": "Quantum industry and opportunity map",
+      "count": 5,
+      "entries": [
+        46,
+        47,
+        48,
+        49,
+        50
+      ]
+    }
+  ],
+  "entries": [
+    {
+      "id": "q01",
+      "number": 1,
+      "category": "Quantum mechanics foundations",
+      "title": "Superposition",
+      "one_liner": "A quantum system can be in a combination of states until it is measured.",
+      "explanation": "In everyday life an object has definite features, but a quantum system can be in a superposition: a combination of possibilities, such as a qubit that is partly 0 and partly 1. Each possibility carries a complex-number amplitude, and the squared size of an amplitude gives the probability of that outcome when the system is measured. Superposition is not the same as simply not knowing a hidden value; amplitudes can add or cancel, which is interference. Quantum algorithms use this to process many possibilities together, then use interference to make the right answers more likely.",
+      "why_it_matters": "It is the first idea behind every quantum algorithm. Understanding it helps you separate real quantum capability from marketing claims that say quantum computers 'try all answers at once'.",
+      "level": "beginner",
+      "sources": [
+        {
+          "title": "Superposition with Qiskit | IBM Quantum Learning",
+          "url": "https://quantum.cloud.ibm.com/learning/modules/quantum-mechanics/superposition-with-qiskit"
+        },
+        {
+          "title": "Quantum information | IBM Quantum Learning",
+          "url": "https://quantum.cloud.ibm.com/learning/courses/basics-of-quantum-information/single-systems/quantum-information"
+        }
+      ],
+      "last_checked": "2026-12-27"
+    },
+    {
+      "id": "q02",
+      "number": 2,
+      "category": "Quantum mechanics foundations",
+      "title": "Entanglement",
+      "one_liner": "Linked particles share one state, and measuring one tells you about the other.",
+      "explanation": "Entanglement is a shared quantum state of two or more particles that cannot be described by giving each particle its own separate state. When particles are entangled, what happens to one is correlated with what happens to the other, even when they are far apart. This does not let anyone send messages faster than light. Entanglement is central to quantum information: it powers protocols such as quantum teleportation and superdense coding, and it is the resource behind the correlations tested in Bell experiments.",
+      "why_it_matters": "Entanglement underpins quantum computing, quantum networks and quantum-secure communication, the technologies investors and builders keep hearing about.",
+      "level": "beginner",
+      "sources": [
+        {
+          "title": "Press release: The Nobel Prize in Physics 2022",
+          "url": "https://www.nobelprize.org/prizes/physics/2022/press-release/"
+        },
+        {
+          "title": "Entanglement in action: Introduction | IBM Quantum Learning",
+          "url": "https://quantum.cloud.ibm.com/learning/courses/basics-of-quantum-information/entanglement-in-action/introduction"
+        }
+      ],
+      "last_checked": "2026-12-27"
+    },
+    {
+      "id": "q03",
+      "number": 3,
+      "category": "Quantum mechanics foundations",
+      "title": "Measurement and the Born rule",
+      "one_liner": "Measuring a superposition gives one random outcome, with probabilities set by amplitudes.",
+      "explanation": "A quantum state evolves smoothly until it is measured. Measurement gives a definite classical result, and in common interpretations the state is said to collapse to that result. The Born rule, published by Max Born in 1926, says the probability of each outcome equals the square of the size of its amplitude. So quantum mechanics predicts probabilities, not single outcomes, for individual measurements. A quantum computer must usually run the same circuit many times, called shots, to estimate those probabilities.",
+      "why_it_matters": "It explains why quantum results are statistical. Any claim of a quantum speed-up has to account for the repeated runs needed to read out an answer.",
+      "level": "intermediate",
+      "sources": [
+        {
+          "title": "Born rule - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Born_rule"
+        },
+        {
+          "title": "Wave function collapse - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Wave_function_collapse"
+        },
+        {
+          "title": "Single systems: Introduction | IBM Quantum Learning",
+          "url": "https://quantum.cloud.ibm.com/learning/courses/basics-of-quantum-information/single-systems/introduction"
+        }
+      ],
+      "last_checked": "2026-12-27"
+    },
+    {
+      "id": "q04",
+      "number": 4,
+      "category": "Quantum mechanics foundations",
+      "title": "The uncertainty principle",
+      "one_liner": "Some pairs of properties, like position and momentum, cannot both be known exactly.",
+      "explanation": "Classical physics assumes every quantity has an exact value at every moment. Quantum mechanics denies this for certain pairs. The more precisely a particle's position is known, the less precisely its momentum can be known, and the other way round. This is not just a limit of imperfect instruments; it follows from the structure of the theory. The uncertainty principle shaped debates about the Copenhagen interpretation associated with Heisenberg and Bohr, and it is one reason quantum behavior looks so different from everyday physics.",
+      "why_it_matters": "It is a reminder that nature sets hard limits. In markets too, precision has limits, and honest forecasts come with ranges, not certainties.",
+      "level": "beginner",
+      "sources": [
+        {
+          "title": "The Uncertainty Principle (Stanford Encyclopedia of Philosophy)",
+          "url": "https://plato.stanford.edu/entries/qt-uncertainty/"
+        }
+      ],
+      "last_checked": "2026-12-27"
+    },
+    {
+      "id": "q05",
+      "number": 5,
+      "category": "Quantum mechanics foundations",
+      "title": "The Schrödinger equation",
+      "one_liner": "The equation that describes how a quantum wave function changes over time.",
+      "explanation": "The Schrödinger equation is the quantum counterpart of Newton's second law. Given the starting state of an isolated system, it predicts how its wave function evolves over time. Schrödinger postulated it in 1925 and published it in 1926, building on Louis de Broglie's idea that matter has wave properties. It predicted the bound states of atoms in agreement with experiments. Schrödinger shared the 1933 Nobel Prize in Physics with Paul Dirac for new productive forms of atomic theory.",
+      "why_it_matters": "It is the rulebook that quantum hardware engineers simulate and control. Knowing it exists helps you read technical quantum news without getting lost.",
+      "level": "intermediate",
+      "sources": [
+        {
+          "title": "Schrödinger equation - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Schr%C3%B6dinger_equation"
+        },
+        {
+          "title": "The Nobel Prize in Physics 1933",
+          "url": "https://www.nobelprize.org/prizes/physics/1933/summary/"
+        }
+      ],
+      "last_checked": "2026-12-27"
+    },
+    {
+      "id": "q06",
+      "number": 6,
+      "category": "Quantum mechanics foundations",
+      "title": "Quantum tunneling",
+      "one_liner": "Particles can pass through barriers that classical physics says they cannot cross.",
+      "explanation": "Quantum tunneling happens when a particle passes through an energy barrier that it does not have enough energy to climb over, according to classical mechanics. It follows from the wave nature of matter: a small part of the wave function can appear on the far side of a short, narrow barrier. The chance of tunneling falls exponentially as the barrier gets higher or wider. Tunneling is used in real devices, including the scanning tunneling microscope, for which Gerd Binnig and Heinrich Rohrer shared half of the 1986 Nobel Prize in Physics.",
+      "why_it_matters": "Tunneling shows quantum effects at work in real technology, from microscopes to the superconducting circuits used in some quantum chips.",
+      "level": "intermediate",
+      "sources": [
+        {
+          "title": "Quantum tunnelling - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Quantum_tunnelling"
+        },
+        {
+          "title": "Press release: The 1986 Nobel Prize in Physics",
+          "url": "https://www.nobelprize.org/prizes/physics/1986/press-release/"
+        }
+      ],
+      "last_checked": "2026-12-27"
+    },
+    {
+      "id": "q07",
+      "number": 7,
+      "category": "Quantum mechanics foundations",
+      "title": "Decoherence",
+      "one_liner": "Contact with the environment destroys fragile quantum behavior.",
+      "explanation": "Quantum systems do not stay isolated. The surrounding environment can, in effect, monitor a system, and as a result the system's quantum superpositions lose their ability to interfere and start to behave like ordinary classical states. This process is called decoherence. It helps explain why we do not see everyday objects in superpositions. For quantum computers, decoherence is a core engineering problem: qubits leak information to their surroundings, so machines need extreme isolation, cooling and error correction.",
+      "why_it_matters": "Decoherence is why useful quantum computers are hard to build and slow to arrive. It is a key reality check on timelines in quantum hype.",
+      "level": "intermediate",
+      "sources": [
+        {
+          "title": "Decoherence and the Transition from Quantum to Classical - Physics Today",
+          "url": "https://physicstoday.aip.org/features/decoherence-and-the-transition-from-quantum-to-classical"
+        },
+        {
+          "title": "Meet Willow, our state-of-the-art quantum chip | Google",
+          "url": "https://blog.google/innovation-and-ai/technology/research/google-willow-quantum-chip/"
+        }
+      ],
+      "last_checked": "2026-12-27"
+    },
+    {
+      "id": "q08",
+      "number": 8,
+      "category": "Quantum mechanics foundations",
+      "title": "Bell's theorem and the 2022 Nobel Prize",
+      "one_liner": "Experiments ruled out hidden instructions and launched quantum information science.",
+      "explanation": "For decades, physicists debated whether entangled particles carry hidden variables, instructions that predetermine measurement results. In the 1960s John Stewart Bell showed that if hidden variables exist, correlations cannot exceed a certain limit, while quantum mechanics predicts stronger correlations. John Clauser, Alain Aspect and Anton Zeilinger ran experiments with entangled photons that violated Bell's inequality. In 2022 they won the Nobel Prize in Physics for these experiments and for pioneering quantum information science.",
+      "why_it_matters": "This work turned a philosophical debate into technology. Quantum computing, quantum networks and quantum cryptography all grew from it.",
+      "level": "intermediate",
+      "sources": [
+        {
+          "title": "Press release: The Nobel Prize in Physics 2022",
+          "url": "https://www.nobelprize.org/prizes/physics/2022/press-release/"
+        },
+        {
+          "title": "The Nobel Prize in Physics 2022: Popular science background",
+          "url": "https://www.nobelprize.org/prizes/physics/2022/popular-information/"
+        }
+      ],
+      "last_checked": "2026-12-27"
+    },
+    {
+      "id": "q09",
+      "number": 9,
+      "category": "Quantum mechanics foundations",
+      "title": "The no-cloning theorem",
+      "one_liner": "An unknown quantum state cannot be copied perfectly.",
+      "explanation": "The no-cloning theorem says it is impossible to create an independent, identical copy of an arbitrary unknown quantum state. Wootters and Zurek, and separately Dieks, published proofs in 1982. The theorem does not stop one system from becoming entangled with another; it only rules out producing a separate exact copy. No-cloning is derived in standard courses on quantum circuits, alongside the fact that non-orthogonal quantum states cannot be perfectly distinguished.",
+      "why_it_matters": "No-cloning protects quantum cryptography, because an eavesdropper cannot copy quantum signals unnoticed. It also means quantum data cannot be backed up like ordinary files.",
+      "level": "advanced",
+      "sources": [
+        {
+          "title": "No-cloning theorem - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/No_cloning_theorem"
+        },
+        {
+          "title": "How the No-Cloning Theorem Got its Name (arXiv:quant-ph/0205076)",
+          "url": "https://arxiv.org/abs/quant-ph/0205076"
+        },
+        {
+          "title": "Quantum circuits: Introduction | IBM Quantum Learning",
+          "url": "https://quantum.cloud.ibm.com/learning/courses/basics-of-quantum-information/quantum-circuits/introduction"
+        }
+      ],
+      "last_checked": "2026-12-27"
+    },
+    {
+      "id": "q10",
+      "number": 10,
+      "category": "Quantum mechanics foundations",
+      "title": "Interference",
+      "one_liner": "Quantum amplitudes can add up or cancel out, like waves.",
+      "explanation": "Because quantum states are described by wave-like amplitudes, different paths to the same outcome can reinforce or cancel each other. This is interference, shown famously in double-slit experiments where particles build up a striped pattern over many impacts. Quantum algorithms are designed so that paths leading to wrong answers cancel and paths leading to right answers reinforce. Interference, not superposition alone, is what makes a quantum algorithm useful.",
+      "why_it_matters": "It is the mechanism behind quantum speed-ups. If a pitch says 'quantum' but never explains interference or a specific algorithm, treat it with caution.",
+      "level": "beginner",
+      "sources": [
+        {
+          "title": "The Feynman Lectures on Physics Vol. I Ch. 37: Quantum Behavior",
+          "url": "https://www.feynmanlectures.caltech.edu/I_37.html"
+        },
+        {
+          "title": "A fast quantum mechanical algorithm for database search (arXiv:quant-ph/9605043)",
+          "url": "https://arxiv.org/abs/quant-ph/9605043"
+        }
+      ],
+      "last_checked": "2026-12-27"
+    },
+    {
+      "id": "q11",
+      "number": 11,
+      "category": "Quantum computing",
+      "title": "Qubits",
+      "one_liner": "The quantum version of a bit, described by complex amplitudes for 0 and 1.",
+      "explanation": "A classical bit is 0 or 1. A qubit is the quantum version: its state is a superposition of |0> and |1>, described by complex-number amplitudes whose squared sizes sum to 1. Those amplitudes can be pictured on a sphere called the Bloch sphere. When measured, a qubit gives 0 or 1 with probabilities set by the Born rule. Qubits can be built from many physical systems, including superconducting circuits, trapped ions, neutral atoms and photons.",
+      "why_it_matters": "Qubit counts are the headline number in quantum news. Knowing what a qubit is helps you judge whether a claim is about quantity or quality.",
+      "level": "beginner",
+      "sources": [
+        {
+          "title": "Bits, gates, and circuits | IBM Quantum Learning",
+          "url": "https://quantum.cloud.ibm.com/learning/courses/utility-scale-quantum-computing/bits-gates-and-circuits"
+        },
+        {
+          "title": "Quantum information | IBM Quantum Learning",
+          "url": "https://quantum.cloud.ibm.com/learning/courses/basics-of-quantum-information/single-systems/quantum-information"
+        }
+      ],
+      "last_checked": "2026-12-27"
+    },
+    {
+      "id": "q12",
+      "number": 12,
+      "category": "Quantum computing",
+      "title": "Quantum gates and circuits",
+      "one_liner": "Reversible operations that rotate and entangle qubits to run an algorithm.",
+      "explanation": "Quantum programs are usually written as circuits: qubits start on the left, and gates act on them step by step. Single-qubit gates rotate a qubit's state, for example creating a superposition. Two-qubit gates, such as the controlled-NOT, can create entanglement. Unlike many classical logic gates, quantum gates are reversible. Circuit depth, meaning how many layers of gates run in sequence, matters because errors build up as circuits get longer on today's noisy hardware.",
+      "why_it_matters": "Circuits are how quantum software is written. Learning to read them is the first practical skill for anyone building quantum tools or content.",
+      "level": "beginner",
+      "sources": [
+        {
+          "title": "Bits, gates, and circuits | IBM Quantum Learning",
+          "url": "https://quantum.cloud.ibm.com/learning/courses/utility-scale-quantum-computing/bits-gates-and-circuits"
+        },
+        {
+          "title": "Quantum circuits: Introduction | IBM Quantum Learning",
+          "url": "https://quantum.cloud.ibm.com/learning/courses/basics-of-quantum-information/quantum-circuits/introduction"
+        }
+      ],
+      "last_checked": "2026-12-27"
+    },
+    {
+      "id": "q13",
+      "number": 13,
+      "category": "Quantum computing",
+      "title": "Error correction and logical qubits",
+      "one_liner": "Many imperfect physical qubits are combined into one reliable logical qubit.",
+      "explanation": "Physical qubits make errors far too often for long computations. Quantum error correction spreads the information of one logical qubit across many physical qubits, so errors can be detected and corrected without destroying the computation. This only helps if physical error rates are below a threshold; otherwise adding qubits adds more errors than it removes. Google reported in 2023 that a larger surface code reduced logical errors, and in December 2024 that its Willow chip operated below threshold.",
+      "why_it_matters": "Logical qubits, not raw qubit counts, decide when quantum computers become useful. Watch this metric to judge real progress.",
+      "level": "intermediate",
+      "sources": [
+        {
+          "title": "Suppressing quantum errors by scaling a surface code logical qubit | Google Research",
+          "url": "https://research.google/blog/suppressing-quantum-errors-by-scaling-a-surface-code-logical-qubit/"
+        },
+        {
+          "title": "Meet Willow, our state-of-the-art quantum chip | Google",
+          "url": "https://blog.google/innovation-and-ai/technology/research/google-willow-quantum-chip/"
+        },
+        {
+          "title": "Quantum error correction - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Quantum_error_correction"
+        }
+      ],
+      "last_checked": "2026-12-27"
+    },
+    {
+      "id": "q14",
+      "number": 14,
+      "category": "Quantum computing",
+      "title": "Shor's algorithm",
+      "one_liner": "A quantum algorithm that factors large numbers efficiently, threatening RSA and ECC.",
+      "explanation": "In 1994 Peter Shor showed that a hypothetical quantum computer could factor integers and compute discrete logarithms in a number of steps polynomial in the input size. These problems are generally thought to be hard for classical computers, and several widely used cryptosystems rely on that hardness. Shor's algorithm is the main reason a large, error-corrected quantum computer would threaten RSA and elliptic-curve cryptography. No machine today is anywhere near large enough to run it on real keys.",
+      "why_it_matters": "It is the reason governments and banks are moving to post-quantum cryptography now, years before such machines exist.",
+      "level": "intermediate",
+      "sources": [
+        {
+          "title": "Polynomial-Time Algorithms for Prime Factorization and Discrete Logarithms on a Quantum Computer (arXiv:quant-ph/9508027)",
+          "url": "https://arxiv.org/abs/quant-ph/9508027"
+        },
+        {
+          "title": "NIST Releases First 3 Finalized Post-Quantum Encryption Standards",
+          "url": "https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards"
+        }
+      ],
+      "last_checked": "2026-12-27"
+    },
+    {
+      "id": "q15",
+      "number": 15,
+      "category": "Quantum computing",
+      "title": "Grover's algorithm",
+      "one_liner": "A quantum search that finds an item in an unsorted list with a quadratic speed-up.",
+      "explanation": "Lov Grover's 1996 algorithm searches an unsorted collection of N items. A classical search needs about N/2 checks on average to have a 50% chance of success. Grover's algorithm uses superposition and interference so that the right answer is found in roughly the square root of N steps. That is a quadratic speed-up, useful but far smaller than the exponential-style speed-up of Shor's algorithm. It also affects symmetric cryptography, where longer keys can compensate.",
+      "why_it_matters": "It shows quantum speed-ups come in different sizes. Quadratic gains are real but modest, which matters when judging business cases.",
+      "level": "intermediate",
+      "sources": [
+        {
+          "title": "A fast quantum mechanical algorithm for database search (arXiv:quant-ph/9605043)",
+          "url": "https://arxiv.org/abs/quant-ph/9605043"
+        }
+      ],
+      "last_checked": "2026-12-27"
+    },
+    {
+      "id": "q16",
+      "number": 16,
+      "category": "Quantum computing",
+      "title": "The NISQ era",
+      "one_liner": "Today's noisy, mid-sized quantum computers, useful for research but not world-changing yet.",
+      "explanation": "John Preskill coined NISQ, Noisy Intermediate-Scale Quantum, for machines with roughly 50 to 100 qubits whose gate noise limits how long a circuit can run reliably. He wrote that such devices would be useful tools for exploring quantum physics and might have other applications, but that a 100-qubit quantum computer would not change the world right away. He urged continued work toward more accurate gates and, eventually, fully fault-tolerant quantum computing.",
+      "why_it_matters": "Most quantum hardware available today is NISQ. Knowing this keeps expectations, and business plans, realistic.",
+      "level": "beginner",
+      "sources": [
+        {
+          "title": "Quantum Computing in the NISQ era and beyond (arXiv:1801.00862)",
+          "url": "https://arxiv.org/abs/1801.00862"
+        }
+      ],
+      "last_checked": "2026-12-27"
+    },
+    {
+      "id": "q17",
+      "number": 17,
+      "category": "Quantum computing",
+      "title": "Superconducting qubits",
+      "one_liner": "Fast qubits made from tiny superconducting circuits, used by Google and IBM.",
+      "explanation": "Superconducting qubits are tiny circuits cooled to near absolute zero. They are fast and built with chip-making techniques, which is why Google and IBM use them. Google's 2019 Sycamore processor had 54 qubits, and its 2024 Willow chip showed error correction below threshold. IBM plans a fault-tolerant system called Starling for 2029. The trade-offs include the need for large dilution refrigerators and, typically, connections only between nearby qubits on the chip.",
+      "why_it_matters": "Superconducting machines are among the most visible in the news, so understanding them helps you read announcements from Google and IBM.",
+      "level": "intermediate",
+      "sources": [
+        {
+          "title": "Quantum Supremacy Using a Programmable Superconducting Processor | Google AI Blog",
+          "url": "https://ai.googleblog.com/2019/10/quantum-supremacy-using-programmable.html"
+        },
+        {
+          "title": "Meet Willow, our state-of-the-art quantum chip | Google",
+          "url": "https://blog.google/innovation-and-ai/technology/research/google-willow-quantum-chip/"
+        },
+        {
+          "title": "Tracking progress on the path to IBM Quantum Starling | IBM Quantum Computing Blog",
+          "url": "https://www.ibm.com/quantum/blog/path-to-ibm-quantum-starling"
+        }
+      ],
+      "last_checked": "2026-12-27"
+    },
+    {
+      "id": "q18",
+      "number": 18,
+      "category": "Quantum computing",
+      "title": "Trapped-ion qubits",
+      "one_liner": "Individual charged atoms held in place and controlled with lasers.",
+      "explanation": "Trapped-ion computers use individual atoms that carry an electric charge, held in place by electromagnetic fields and controlled with lasers. Because every ion of the same element is identical, these qubits are naturally uniform. IonQ describes using lasers for preparation, operations and readout. Quantinuum introduced its Helios trapped-ion system in November 2025, which uses its architecture to give qubits all-to-all connectivity. Trapped-ion gates are generally slower than superconducting gates.",
+      "why_it_matters": "Trapped ions are a leading hardware approach. Comparing modalities helps you see that no single design has won yet.",
+      "level": "intermediate",
+      "sources": [
+        {
+          "title": "IonQ | Our Trapped Ion Technology",
+          "url": "https://www.ionq.com/technology"
+        },
+        {
+          "title": "Introducing Helios: The Most Accurate Quantum Computer in the World | Quantinuum",
+          "url": "https://quantinuum.com/blog/introducing-helios-the-most-accurate-quantum-computer-in-the-world"
+        }
+      ],
+      "last_checked": "2026-12-27"
+    },
+    {
+      "id": "q19",
+      "number": 19,
+      "category": "Quantum computing",
+      "title": "Neutral-atom qubits",
+      "one_liner": "Uncharged atoms held by laser tweezers and moved around to connect qubits.",
+      "explanation": "Neutral-atom computers trap uncharged atoms with focused laser beams, often called optical tweezers, and can rearrange them during a computation. QuEra builds neutral-atom machines and works on fault-tolerant systems with Harvard, MIT and others. In December 2023 a Harvard-led team reported a logical quantum processor based on reconfigurable atom arrays with up to 48 logical qubits. QuEra says its fault-tolerant system Libra is planned for Amazon Braket in 2028, targeting 256 logical qubits.",
+      "why_it_matters": "Neutral atoms scaled logical-qubit experiments quickly. Roadmap targets are plans, not delivered products, so track whether they are met.",
+      "level": "intermediate",
+      "sources": [
+        {
+          "title": "Quantum Error Correction with Neutral Atoms | QuEra",
+          "url": "https://www.quera.com/quantum-error-correction"
+        }
+      ],
+      "last_checked": "2026-12-27"
+    },
+    {
+      "id": "q20",
+      "number": 20,
+      "category": "Quantum computing",
+      "title": "Photonic qubits",
+      "one_liner": "Qubits encoded in particles of light, built with silicon photonics.",
+      "explanation": "Photonic quantum computers encode qubits in light. PsiQuantum builds photonic components, including single-photon sources, detectors and optical switches, on standard 300 mm silicon wafers in a high-volume semiconductor foundry, using a 45 nm process. The pitch is that photonics can reuse existing chip manufacturing and networking technology to scale. Photons interact weakly, so creating the entanglement needed for computation and error correction requires clever measurement-based schemes and very low optical losses.",
+      "why_it_matters": "Photonics bets on manufacturing scale. It is one more modality to watch, and a reminder that the winning hardware is still undecided.",
+      "level": "intermediate",
+      "sources": [
+        {
+          "title": "Quantum Computing | PsiQuantum",
+          "url": "https://www.psiquantum.com/quantum-computing"
+        }
+      ],
+      "last_checked": "2026-12-27"
+    },
+    {
+      "id": "q21",
+      "number": 21,
+      "category": "Quantum computing",
+      "title": "Google Willow (December 2024)",
+      "one_liner": "A chip that cut errors as it scaled and ran a benchmark beyond supercomputers.",
+      "explanation": "On December 9, 2024, Google announced Willow. As it grew surface-code arrays from 3x3 to 5x5 to 7x7 encoded qubits, the logical error rate roughly halved at each step, showing error correction below threshold, a goal pursued for almost 30 years. Willow also ran a random circuit sampling benchmark in under five minutes that Google estimated would take one of today's fastest supercomputers 10 septillion (10^25) years. That benchmark is not a useful business application.",
+      "why_it_matters": "Willow is real progress on reliability. But benchmark records are not commercial advantage, so do not read them as near-term revenue.",
+      "level": "intermediate",
+      "sources": [
+        {
+          "title": "Meet Willow, our state-of-the-art quantum chip | Google",
+          "url": "https://blog.google/innovation-and-ai/technology/research/google-willow-quantum-chip/"
+        }
+      ],
+      "last_checked": "2026-12-27"
+    },
+    {
+      "id": "q22",
+      "number": 22,
+      "category": "Quantum computing",
+      "title": "Quantum advantage claims and their limits",
+      "one_liner": "Claims that a quantum computer beat classical machines are often disputed and narrow.",
+      "explanation": "In October 2019 Google said its Sycamore processor completed a sampling task in about 200 seconds that would take a supercomputer about 10,000 years. IBM replied that a classical simulation could do it in about 2.5 days, so the threshold had not been met. IBM plans Starling for 2029, targeting 100 million operations on 200 qubits. Advantage claims depend on the task and on the best classical method known.",
+      "why_it_matters": "Headlines often overstate progress. Checking who disputes a claim, and whether the task is useful, protects you from hype-driven decisions.",
+      "level": "advanced",
+      "sources": [
+        {
+          "title": "Quantum Supremacy Using a Programmable Superconducting Processor | Google AI Blog",
+          "url": "https://ai.googleblog.com/2019/10/quantum-supremacy-using-programmable.html"
+        },
+        {
+          "title": "On \"quantum supremacy\" | IBM Quantum Computing Blog",
+          "url": "https://www.ibm.com/blogs/research/2019/10/on-quantum-supremacy/"
+        },
+        {
+          "title": "Tracking progress on the path to IBM Quantum Starling | IBM Quantum Computing Blog",
+          "url": "https://www.ibm.com/quantum/blog/path-to-ibm-quantum-starling"
+        }
+      ],
+      "last_checked": "2026-12-27"
+    },
+    {
+      "id": "q23",
+      "number": 23,
+      "category": "Quantum and post-quantum security",
+      "title": "The threat to RSA and elliptic-curve cryptography",
+      "one_liner": "A large quantum computer could break the public-key cryptography used across the internet.",
+      "explanation": "Public-key encryption and digital signatures rely on math problems that ordinary computers find extremely hard, such as factoring large numbers and discrete logarithms. Shor's algorithm solves these problems efficiently on a sufficiently powerful quantum computer. NIST calls such a machine a cryptanalytically relevant quantum computer. It does not exist today, but it would threaten RSA and elliptic-curve cryptography, which protect email, banking, websites and blockchain signatures.",
+      "why_it_matters": "Security migrations take years. Businesses that handle sensitive data or crypto assets should know the risk and the replacement standards.",
+      "level": "beginner",
+      "sources": [
+        {
+          "title": "Polynomial-Time Algorithms for Prime Factorization and Discrete Logarithms on a Quantum Computer (arXiv:quant-ph/9508027)",
+          "url": "https://arxiv.org/abs/quant-ph/9508027"
+        },
+        {
+          "title": "NIST Releases First 3 Finalized Post-Quantum Encryption Standards",
+          "url": "https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards"
+        },
+        {
+          "title": "NIST Report Provides Guidelines for Transition to Post-Quantum Cryptography Standards (Oct 2026)",
+          "url": "https://www.nist.gov/news-events/news/2026/10/nist-report-provides-guidelines-transition-post-quantum-cryptography"
+        }
+      ],
+      "last_checked": "2026-12-27"
+    },
+    {
+      "id": "q24",
+      "number": 24,
+      "category": "Quantum and post-quantum security",
+      "title": "Harvest now, decrypt later",
+      "one_liner": "Attackers can store encrypted data today and decrypt it once quantum computers mature.",
+      "explanation": "Even before a powerful quantum computer exists, attackers can intercept and store encrypted data with the intention of decrypting it later. The BIS calls this a 'harvest now, decrypt later' attack and says it means data stored or transmitted today are already exposed. NIST says this threat is one of the main reasons the move to post-quantum cryptography is urgent, and suggests prioritizing post-quantum key establishment for data that must stay secret for a long time.",
+      "why_it_matters": "Data with a long secrecy lifetime, such as financial records, is at risk now. Quantum-safe security is becoming a business requirement.",
+      "level": "beginner",
+      "sources": [
+        {
+          "title": "Project Leap: Quantum-proofing the financial system | BIS",
+          "url": "https://www.bis.org/about/bisih/topics/cyber_security/leap.htm"
+        },
+        {
+          "title": "NIST Report Provides Guidelines for Transition to Post-Quantum Cryptography Standards (Oct 2026)",
+          "url": "https://www.nist.gov/news-events/news/2026/10/nist-report-provides-guidelines-transition-post-quantum-cryptography"
+        }
+      ],
+      "last_checked": "2026-12-27"
+    },
+    {
+      "id": "q25",
+      "number": 25,
+      "category": "Quantum and post-quantum security",
+      "title": "NIST post-quantum standards: FIPS 203, 204, 205",
+      "one_liner": "Finalized in August 2024, these are the main replacements for quantum-vulnerable encryption.",
+      "explanation": "On August 13, 2024, NIST finalized three post-quantum standards. FIPS 203 (ML-KEM, from CRYSTALS-Kyber) is the primary standard for general encryption and key exchange. FIPS 204 (ML-DSA, from CRYSTALS-Dilithium) is the primary standard for digital signatures. FIPS 205 (SLH-DSA, from SPHINCS+) is a hash-based signature backup. NIST encouraged administrators to start migrating immediately because full integration takes time. A final NIST transition report, IR 8547, followed in October 2026.",
+      "why_it_matters": "These standards are the practical fix. Skills in post-quantum migration and cryptographic inventory are a growing business opportunity.",
+      "level": "intermediate",
+      "sources": [
+        {
+          "title": "NIST Releases First 3 Finalized Post-Quantum Encryption Standards",
+          "url": "https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards"
+        },
+        {
+          "title": "Post-Quantum Cryptography | NIST CSRC",
+          "url": "https://csrc.nist.gov/pqc-standardization"
+        },
+        {
+          "title": "IR 8547, Transition to Post-Quantum Cryptography Standards | NIST CSRC",
+          "url": "https://csrc.nist.gov/pubs/ir/8547/final"
+        }
+      ],
+      "last_checked": "2026-12-27"
+    },
+    {
+      "id": "q26",
+      "number": 26,
+      "category": "Quantum and post-quantum security",
+      "title": "What quantum means for Bitcoin keys",
+      "one_liner": "Coins whose public keys are visible on-chain would be most exposed to a future quantum attack.",
+      "explanation": "Bitcoin signatures rely on elliptic-curve cryptography, which Shor's algorithm could break on a large enough quantum computer. Public keys become visible on-chain when coins are spent, and some older output types expose them directly. Draft BIP 361, assigned February 11, 2026, states that as of March 1, 2026, over 34% of all bitcoin had revealed a public key on-chain. It proposes a phased sunset of legacy signatures after a post-quantum output type exists. It is a draft, not an adopted rule.",
+      "why_it_matters": "Holders should understand address reuse and follow official upgrade discussions, without panicking or trusting 'quantum-safe' token promotions.",
+      "level": "intermediate",
+      "sources": [
+        {
+          "title": "BIP 361: Post Quantum Migration and Legacy Signature Sunset",
+          "url": "https://bitcoin.org/bip/361/"
+        },
+        {
+          "title": "Polynomial-Time Algorithms for Prime Factorization and Discrete Logarithms on a Quantum Computer (arXiv:quant-ph/9508027)",
+          "url": "https://arxiv.org/abs/quant-ph/9508027"
+        }
+      ],
+      "last_checked": "2026-12-27"
+    },
+    {
+      "id": "q27",
+      "number": 27,
+      "category": "Quantum and post-quantum security",
+      "title": "What quantum means for Ethereum",
+      "one_liner": "Ethereum is preparing post-quantum upgrades, but most accounts are not quantum-safe yet.",
+      "explanation": "Ethereum.org says no quantum computer can break Ethereum's cryptography today, but recent research suggests the gap is closing faster than expected. It cites a March 2026 Google Quantum AI estimate that breaking 256-bit elliptic-curve cryptography could need roughly 1,200 logical qubits. Four areas need post-quantum upgrades: validator signatures, data-availability commitments, account signatures and rollup proof systems. The Ethereum Foundation formed a Post-Quantum Security team in January 2026. Most accounts still use ECDSA signatures.",
+      "why_it_matters": "Crypto holders should follow official channels for post-quantum wallet options and ignore anyone asking for seed phrases to 'upgrade' security.",
+      "level": "intermediate",
+      "sources": [
+        {
+          "title": "A more secure Ethereum | ethereum.org",
+          "url": "https://ethereum.org/roadmap/future-proofing/"
+        },
+        {
+          "title": "Ethereum, quantum computing and AI: FAQ | pq.ethereum.org",
+          "url": "https://pq.ethereum.org/faq/"
+        }
+      ],
+      "last_checked": "2026-12-27"
+    },
+    {
+      "id": "q28",
+      "number": 28,
+      "category": "Quantum finance",
+      "title": "Quantum Monte Carlo and amplitude estimation",
+      "one_liner": "A quantum method that could price derivatives with fewer samples than classical Monte Carlo.",
+      "explanation": "Banks price many derivatives with Monte Carlo simulation, which averages payoffs over many random scenarios. Its error shrinks slowly, roughly with the square root of the number of samples. Quantum amplitude estimation can, in theory, reach the same accuracy with quadratically fewer samples. A 2018 paper showed how to prepare the probability distributions, implement payoffs and read out prices this way. The speed-up assumes fault-tolerant hardware that does not yet exist at the needed scale.",
+      "why_it_matters": "Pricing and risk are huge computing costs in finance. A real speed-up would matter, but it is a future prospect, not a current product.",
+      "level": "advanced",
+      "sources": [
+        {
+          "title": "Quantum computational finance: Monte Carlo pricing of financial derivatives (arXiv:1805.00109)",
+          "url": "https://arxiv.org/abs/1805.00109"
+        },
+        {
+          "title": "Quantum computing and the financial system: opportunities and risks | BIS Paper 149",
+          "url": "https://www.bis.org/publ/bppdf/bispap149.htm"
+        }
+      ],
+      "last_checked": "2026-12-27"
+    },
+    {
+      "id": "q29",
+      "number": 29,
+      "category": "Quantum finance",
+      "title": "Option pricing on quantum computers",
+      "one_liner": "JPMorgan and IBM researchers showed how to price several option types with amplitude estimation.",
+      "explanation": "A 2020 paper by researchers from JPMorgan Chase and IBM presented a method to price vanilla, multi-asset and barrier options on a gate-based quantum computer using amplitude estimation, which offers a quadratic speed-up over classical Monte Carlo. They ran small pricing circuits on IBM quantum hardware and used error mitigation to reduce noise. These were proof-of-concept experiments on small problems, not production pricing engines.",
+      "why_it_matters": "It shows banks are researching quantum seriously. It does not show quantum computers pricing options faster than classical systems today.",
+      "level": "advanced",
+      "sources": [
+        {
+          "title": "Option Pricing using Quantum Computers (arXiv:1905.02666)",
+          "url": "https://arxiv.org/abs/1905.02666"
+        },
+        {
+          "title": "Global Technology Applied Research | JPMorganChase",
+          "url": "https://www.jpmorgan.com/technology/applied-research"
+        }
+      ],
+      "last_checked": "2026-12-27"
+    },
+    {
+      "id": "q30",
+      "number": 30,
+      "category": "Quantum finance",
+      "title": "Portfolio optimization with QAOA",
+      "one_liner": "A hybrid quantum-classical algorithm for hard combinatorial optimization problems.",
+      "explanation": "The Quantum Approximate Optimization Algorithm (QAOA), introduced by Farhi, Goldstone and Gutmann in 2014, produces approximate solutions to combinatorial optimization problems. A classical optimizer tunes the parameters of a quantum circuit, and solution quality can improve as the circuit gets deeper. Choosing a subset of assets under constraints can be written as this kind of problem. On today's noisy hardware, QAOA has not shown a clear, practical advantage over strong classical optimizers for real portfolios.",
+      "why_it_matters": "Portfolio optimization is a popular quantum finance pitch. Treat claims of better returns from quantum optimizers as unproven.",
+      "level": "advanced",
+      "sources": [
+        {
+          "title": "A Quantum Approximate Optimization Algorithm (arXiv:1411.4028)",
+          "url": "https://arxiv.org/abs/1411.4028"
+        }
+      ],
+      "last_checked": "2026-12-27"
+    },
+    {
+      "id": "q31",
+      "number": 31,
+      "category": "Quantum finance",
+      "title": "Quantum annealing for portfolios",
+      "one_liner": "Special-purpose quantum machines that search for low-energy solutions to optimization problems.",
+      "explanation": "Quantum annealers, such as D-Wave's systems, are designed to find low-energy states of a problem encoded as an energy landscape, which suits certain optimization tasks. A 2020 study used a D-Wave 2000Q to select portfolios from 40 liquid U.S. stocks and reported that practitioners can use it to select attractive portfolios. Such studies are small experiments. They do not show that annealing beats the best classical methods or improves real investment returns.",
+      "why_it_matters": "Annealing is commercially available for experiments, but results should be compared with classical solvers before anyone trusts them.",
+      "level": "advanced",
+      "sources": [
+        {
+          "title": "Portfolio Optimization of 40 Stocks Using DWave's Quantum Annealer (arXiv:2007.01430)",
+          "url": "https://arxiv.org/abs/2007.01430"
+        },
+        {
+          "title": "What is Quantum Computing? | D-Wave",
+          "url": "https://www.dwavesys.com/learn/quantum-computing/"
+        }
+      ],
+      "last_checked": "2026-12-27"
+    },
+    {
+      "id": "q32",
+      "number": 32,
+      "category": "Quantum finance",
+      "title": "Quantum machine learning",
+      "one_liner": "A research field with promise, but open questions about training and real advantage.",
+      "explanation": "Quantum machine learning combines quantum computing and machine learning. A 2023 review says it has potential to accelerate data analysis, especially for quantum data, but that challenges remain, including the trainability of quantum models. A 2022 perspective by Schuld and Killoran argues it is hard to judge the practical power of quantum computers for machine learning, and questions whether 'beating' classical machine learning should dominate the field. Classical machine learning is already very strong.",
+      "why_it_matters": "Be skeptical of products promising quantum AI trading edges. The research itself says practical advantage is unproven.",
+      "level": "advanced",
+      "sources": [
+        {
+          "title": "Challenges and Opportunities in Quantum Machine Learning (arXiv:2303.09491)",
+          "url": "https://arxiv.org/abs/2303.09491"
+        },
+        {
+          "title": "Is quantum advantage the right goal for quantum machine learning? (arXiv:2203.01340)",
+          "url": "https://arxiv.org/abs/2203.01340"
+        }
+      ],
+      "last_checked": "2026-12-27"
+    },
+    {
+      "id": "q33",
+      "number": 33,
+      "category": "Quantum finance",
+      "title": "HSBC and IBM bond-trading trial (2025)",
+      "one_liner": "A hybrid quantum-classical trial improved trade-fill predictions by up to 34%.",
+      "explanation": "In September 2025, HSBC and IBM announced a trial that applied hybrid quantum-classical methods to HSBC's production-scale European corporate bond trading data. The goal was to predict how likely customer inquiries were to be filled. IBM reported up to a 34% improvement over classical techniques used for comparison, from experiments on IBM Quantum Heron processors. This is promising evidence from one use case, not proof of broad quantum advantage in trading, and results depend on the classical baseline chosen.",
+      "why_it_matters": "It is one of the most concrete bank results so far. Read such claims as early signals, not as a reason to expect trading profits.",
+      "level": "intermediate",
+      "sources": [
+        {
+          "title": "HSBC breaks new ground in quantum-enabled algorithmic trading with IBM quantum computers | IBM",
+          "url": "https://www.ibm.com/quantum/blog/hsbc-algorithmic-bond-trading"
+        },
+        {
+          "title": "HSBC and Quantum | HSBC",
+          "url": "https://www.hsbc.com/who-we-are/hsbc-and-digital/hsbc-and-quantum"
+        }
+      ],
+      "last_checked": "2026-12-27"
+    },
+    {
+      "id": "q34",
+      "number": 34,
+      "category": "Quantum finance",
+      "title": "JPMorgan's quantum research program",
+      "one_liner": "A large bank building in-house quantum algorithms for pricing, risk and optimization.",
+      "explanation": "JPMorganChase says it was one of the first financial institutions to invest in quantum computing and build an internal team of quantum scientists. It reports new quantum algorithms for portfolio optimization, option pricing, risk analysis and machine learning uses such as fraud detection, and a completed study of quantum 'deep hedging' with QC Ware. The firm also researches quantum-safe cryptography. These are research outputs; the bank does not claim quantum computers are running its production trading.",
+      "why_it_matters": "Big banks invest early to be ready. Following their published research is a good way to track which finance use cases are realistic.",
+      "level": "intermediate",
+      "sources": [
+        {
+          "title": "Global Technology Applied Research | JPMorganChase",
+          "url": "https://www.jpmorgan.com/technology/applied-research"
+        },
+        {
+          "title": "Option Pricing using Quantum Computers (arXiv:1905.02666)",
+          "url": "https://arxiv.org/abs/1905.02666"
+        }
+      ],
+      "last_checked": "2026-12-27"
+    },
+    {
+      "id": "q35",
+      "number": 35,
+      "category": "Quantum finance",
+      "title": "Where quantum finance stands today",
+      "one_liner": "Promising research and pilots, but quantum computers are still experimental for finance.",
+      "explanation": "The BIS wrote in October 2024 that quantum computers are still in an experimental phase, but may in future help with problems such as stress testing, macroeconomic analysis and asset pricing. It also warned that quantum computers threaten widely used cryptography, and that harvest-now-decrypt-later risk requires immediate preparation. In 2025 the BIS published a quantum-readiness roadmap urging the financial system to start migrating now. So the clearest near-term finance impact is security, not faster trading.",
+      "why_it_matters": "For most businesses, preparing for post-quantum security is the practical step today. Quantum trading advantage remains unproven.",
+      "level": "beginner",
+      "sources": [
+        {
+          "title": "Quantum computing and the financial system: opportunities and risks | BIS Paper 149",
+          "url": "https://www.bis.org/publ/bppdf/bispap149.htm"
+        },
+        {
+          "title": "Quantum-readiness for the financial system: a roadmap | BIS Paper 158",
+          "url": "https://www.bis.org/publ/bppdf/bispap158.htm"
+        }
+      ],
+      "last_checked": "2026-12-27"
+    },
+    {
+      "id": "q36",
+      "number": 36,
+      "category": "Wealth and markets principles",
+      "title": "Compounding",
+      "one_liner": "Returns earn returns, so time in the market matters more than most people expect.",
+      "explanation": "Compound interest is interest earned on interest. Investor.gov gives a simple example: $100 earning 5% a year becomes $105 after one year and $110.25 after two, because the second year also earns interest on the first year's $5. Left alone, it grows to more than $162 in 10 years and almost $340 in 25 years. The Rule of 72 estimates doubling time: divide 72 by the annual return, so 9% doubles money in about 8 years. Returns are never guaranteed.",
+      "why_it_matters": "Starting early and staying invested lets compounding work. Fees and losses interrupt it, so protecting compounding is a core wealth habit.",
+      "level": "beginner",
+      "sources": [
+        {
+          "title": "What is compound interest? | Investor.gov",
+          "url": "https://www.investor.gov/additional-resources/information/youth/teachers-classroom-resources/what-compound-interest"
+        },
+        {
+          "title": "Compound Interest Calculator | Investor.gov",
+          "url": "https://www.investor.gov/financial-tools-calculators/calculators/compound-interest-calculator"
+        }
+      ],
+      "last_checked": "2026-12-27"
+    },
+    {
+      "id": "q37",
+      "number": 37,
+      "category": "Wealth and markets principles",
+      "title": "Diversification and asset allocation",
+      "one_liner": "Spreading money across investments reduces the damage from any single one.",
+      "explanation": "Asset allocation means dividing investments among assets such as stocks, bonds and cash, based on your time horizon and risk tolerance. Diversification means spreading money among different investments to reduce risk, summed up as 'don't put all your eggs in one basket'. It works across asset classes and within them, for example across many companies and sectors. Mutual funds and ETFs make diversification easier. Diversification reduces risk but cannot eliminate it or guarantee against losses.",
+      "why_it_matters": "Concentration in one hyped theme, such as a single quantum stock or token, exposes you to large losses. Diversification is the basic defense.",
+      "level": "beginner",
+      "sources": [
+        {
+          "title": "Asset Allocation and Diversification | Investor.gov",
+          "url": "https://www.investor.gov/introduction-investing/getting-started/asset-allocation"
+        }
+      ],
+      "last_checked": "2026-12-27"
+    },
+    {
+      "id": "q38",
+      "number": 38,
+      "category": "Wealth and markets principles",
+      "title": "Risk versus return",
+      "one_liner": "Higher potential returns generally come with a higher chance of losing money.",
+      "explanation": "In finance, risk is the uncertainty about an investment's return and the potential harm if returns differ from what was expected. In general, as investment risks rise, investors seek higher returns to compensate. The SEC notes that savings accounts are safe but may not keep up with inflation, while investing offers a greater chance of growth over longer periods with more risk. Any offer of high returns with little or no risk is a classic warning sign.",
+      "why_it_matters": "Every 'quantum' investment pitch should be weighed against its risk. If returns sound guaranteed, that is a red flag.",
+      "level": "beginner",
+      "sources": [
+        {
+          "title": "Risk | Investor.gov glossary",
+          "url": "https://www.investor.gov/introduction-investing/investing-basics/glossary/risk"
+        },
+        {
+          "title": "Asset Allocation and Diversification | Investor.gov",
+          "url": "https://www.investor.gov/introduction-investing/getting-started/asset-allocation"
+        },
+        {
+          "title": "SEC Roadmap: Risk",
+          "url": "https://www.sec.gov/investor/pubs/roadmap/risk.htm"
+        }
+      ],
+      "last_checked": "2026-12-27"
+    },
+    {
+      "id": "q39",
+      "number": 39,
+      "category": "Wealth and markets principles",
+      "title": "Fees and expenses",
+      "one_liner": "Costs come straight out of returns, and small yearly fees compound into large losses.",
+      "explanation": "Funds pass their costs to investors as fees and expenses, which reduce investment returns. The SEC explains that a fund with higher costs must perform better than a lower-cost fund to give you the same return. Common costs include management fees and 12b-1 distribution fees, listed in the prospectus fee table. Investor.gov notes that passive index funds usually have lower fees and expenses than actively managed funds, and that higher fees can significantly lower returns over time.",
+      "why_it_matters": "Fees are one of the few things investors can control. Lower costs leave more money to compound.",
+      "level": "beginner",
+      "sources": [
+        {
+          "title": "Mutual Fund and ETF Fees and Expenses - Investor Bulletin | Investor.gov",
+          "url": "https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/mutual-fund-and-etf-fees-and-expenses-investor-bulletin"
+        },
+        {
+          "title": "Index Fund | Investor.gov glossary",
+          "url": "https://www.investor.gov/introduction-investing/investing-basics/glossary/index-fund"
+        }
+      ],
+      "last_checked": "2026-12-27"
+    },
+    {
+      "id": "q40",
+      "number": 40,
+      "category": "Wealth and markets principles",
+      "title": "Volatility drag",
+      "one_liner": "Bumpy returns compound to less than their average, and leverage makes the gap bigger.",
+      "explanation": "Volatility drag is the gap between an investment's average (arithmetic) return and its compound (geometric) growth rate. It is approximately half the variance of returns: compound return is roughly average return minus variance divided by 2. For example, an 8% average return with 20% volatility compounds at roughly 6%. A sequence of +2% and -2% days averages zero but loses a little each cycle. Leverage magnifies the drag, while diversification can reduce it.",
+      "why_it_matters": "It explains why wild swings hurt long-term growth, and why leveraged products can lose money even when the underlying ends flat.",
+      "level": "intermediate",
+      "sources": [
+        {
+          "title": "What Is Volatility Drag? Formula, Examples and Leverage | Return Stacked",
+          "url": "https://www.returnstacked.com/return-stacking-and-volatility-drag/"
+        }
+      ],
+      "last_checked": "2026-12-27"
+    },
+    {
+      "id": "q41",
+      "number": 41,
+      "category": "Wealth and markets principles",
+      "title": "Leverage, margin and liquidation",
+      "one_liner": "Borrowed money magnifies gains and losses, and can force sales at the worst time.",
+      "explanation": "A margin account lets you borrow from a broker to buy securities. FINRA warns this brings the risk of significant losses, sometimes more than you deposited. If your equity falls below the maintenance requirement, generally 25% under FINRA rules, the firm may force the sale, or liquidation, of your securities. Leveraged ETFs have a related problem: they usually target a daily multiple, and over longer periods results can differ significantly and bring sudden losses.",
+      "why_it_matters": "Leverage is the fastest way to lose capital. Understanding liquidation protects anyone experimenting with leveraged trading.",
+      "level": "intermediate",
+      "sources": [
+        {
+          "title": "Investing with Borrowed Funds: No \"Margin\" for Error | FINRA",
+          "url": "https://www.finra.org/investors/alerts/investing-borrowed-funds-no-margin-error"
+        },
+        {
+          "title": "Updated Investor Bulletin: Leveraged and Inverse ETFs | Investor.gov",
+          "url": "https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-alerts/sec"
+        },
+        {
+          "title": "The Lowdown on Leveraged and Inverse Exchange-Traded Products | FINRA",
+          "url": "https://www.finra.org/investors/insights/lowdown-leveraged-and-inverse-exchange-traded-products"
+        }
+      ],
+      "last_checked": "2026-12-27"
+    },
+    {
+      "id": "q42",
+      "number": 42,
+      "category": "Wealth and markets principles",
+      "title": "The Kelly criterion",
+      "one_liner": "A formula for bet sizing that maximizes long-term growth, often used in smaller fractions.",
+      "explanation": "The Kelly criterion, described by John L. Kelly Jr. at Bell Labs in 1956, sizes bets to maximize the long-term growth rate of wealth, measured by the expected logarithm of wealth. Betting more than the Kelly amount increases the risk of ruin. Many practitioners use fractional Kelly, such as half or quarter Kelly, to reduce volatility, drawdowns and the effect of model error, at the cost of slower growth. Kelly sizing depends on knowing your edge accurately, which is rarely true in markets.",
+      "why_it_matters": "Position sizing matters as much as picking winners. Overestimating your edge and betting too big is a common path to ruin.",
+      "level": "advanced",
+      "sources": [
+        {
+          "title": "Kelly criterion - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Kelly_criterion"
+        }
+      ],
+      "last_checked": "2026-12-27"
+    },
+    {
+      "id": "q43",
+      "number": 43,
+      "category": "Wealth and markets principles",
+      "title": "Base rates",
+      "one_liner": "Start from how often something usually happens before trusting a specific story.",
+      "explanation": "Tversky and Kahneman showed in 1974 that people rely on mental shortcuts, or heuristics, that can lead to systematic errors. One is neglecting base rates: the underlying frequency of an outcome in a group. A vivid story about one company or coin can feel convincing, even when most similar cases fail. Good decisions start with the base rate, such as how often active funds beat the index or how often new tokens survive, and then adjust for specific evidence.",
+      "why_it_matters": "Base rates cut through hype. Asking 'how often does this kind of bet work?' is a cheap way to avoid expensive mistakes.",
+      "level": "intermediate",
+      "sources": [
+        {
+          "title": "Tversky & Kahneman (1974), Judgment under Uncertainty: Heuristics and Biases, Science",
+          "url": "https://www.cs.tufts.edu/comp/150AIH/pdf/TverskyKa74.pdf"
+        },
+        {
+          "title": "Investor Bulletin: Behavioral Patterns of U.S. Investors | Investor.gov",
+          "url": "https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins-72"
+        }
+      ],
+      "last_checked": "2026-12-27"
+    },
+    {
+      "id": "q44",
+      "number": 44,
+      "category": "Wealth and markets principles",
+      "title": "Behavioral biases",
+      "one_liner": "Predictable habits like overtrading and chasing past performance undermine returns.",
+      "explanation": "An SEC investor bulletin summarizes a Library of Congress report that identifies nine investing behaviors that can undermine performance: active trading, the disposition effect, focusing on past performance and ignoring fees, familiarity bias, manias and panics, momentum investing, naive diversification, noise trading and inadequate diversification. These habits are common and often driven by emotion. Simple rules, such as a written plan and automatic contributions, can reduce their impact.",
+      "why_it_matters": "Many losses come from behavior, not bad assets. Knowing your biases is one of the highest-return skills in investing.",
+      "level": "beginner",
+      "sources": [
+        {
+          "title": "Investor Bulletin: Behavioral Patterns of U.S. Investors | Investor.gov",
+          "url": "https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins-72"
+        }
+      ],
+      "last_checked": "2026-12-27"
+    },
+    {
+      "id": "q45",
+      "number": 45,
+      "category": "Wealth and markets principles",
+      "title": "Index investing evidence",
+      "one_liner": "Most active large-cap funds have trailed the S&P 500 over long periods.",
+      "explanation": "Index funds follow a passive strategy designed to match an index before fees, usually with lower costs than active funds. The SPIVA scorecards compare active funds with indexes. According to SPIVA U.S. Year-End 2025 data, 79% of active large-cap U.S. equity funds underperformed the S&P 500 in 2025, and 92.9% did so over the 20 years to December 31, 2025. Past results do not guarantee future results, and index funds still fall when markets fall.",
+      "why_it_matters": "Low-cost broad index funds are a well-evidenced core for long-term investing, leaving less room for costly speculation.",
+      "level": "beginner",
+      "sources": [
+        {
+          "title": "Index Fund | Investor.gov glossary",
+          "url": "https://www.investor.gov/introduction-investing/investing-basics/glossary/index-fund"
+        },
+        {
+          "title": "Active funds vs the S&P 500: SPIVA data for 2025 | GetHossa",
+          "url": "https://gethossa.com/blog/spiva-active-funds-vs-sp-500-statistics"
+        }
+      ],
+      "last_checked": "2026-12-27"
+    },
+    {
+      "id": "q46",
+      "number": 46,
+      "category": "Quantum industry and opportunity map",
+      "title": "Market size estimates",
+      "one_liner": "Quantum revenue is small today, while forecasts for 2035 vary widely.",
+      "explanation": "McKinsey's 2026 Quantum Technology Monitor reports that quantum computing companies passed $1 billion in revenue in 2025, and estimates $3.2 billion to $4.4 billion by 2028. It puts the quantum technology market at $60 billion to $100 billion by 2035, and the value at stake from quantum computing for industries at $1.3 trillion to $2.7 trillion. Investment in quantum start-ups reached $12.6 billion in 2025. Forecasts are estimates, not guarantees, and 'value at stake' is not revenue.",
+      "why_it_matters": "Big forecast numbers attract hype. Separating today's revenue from future projections helps you judge opportunities soberly.",
+      "level": "intermediate",
+      "sources": [
+        {
+          "title": "McKinsey Quantum Technology Monitor 2026 (PDF)",
+          "url": "https://www.mckinsey.com/~/media/mckinsey/business%20functions/technology/our%20insights/mckinsey%20quantum%20technology%20monitor%202026%20a%20commercial%20tipping%20point/quantum-technology-monitor-2026.pdf"
+        },
+        {
+          "title": "McKinsey Quantum Technology Monitor 2025: The Year of Quantum (PDF)",
+          "url": "https://www.mckinsey.com/~/media/mckinsey/business%20functions/mckinsey%20digital/our%20insights/the%20year%20of%20quantum%20from%20concept%20to%20reality%20in%202025/the-year-of-quantum-from-concept-to-reality-in-2025.pdf"
+        }
+      ],
+      "last_checked": "2026-12-27"
+    },
+    {
+      "id": "q47",
+      "number": 47,
+      "category": "Quantum industry and opportunity map",
+      "title": "Public quantum companies and valuation risks",
+      "one_liner": "Listed quantum companies often have small revenues, losses and very volatile shares.",
+      "explanation": "Several pure-play quantum companies are listed, including IonQ, Quantinuum, Rigetti, D-Wave, Infleqtion and Quantum Computing Inc., while IBM, Alphabet and Microsoft build quantum computers inside much larger businesses. A December 2026 review of filings for the quarter ended September 30, 2026, found quarterly revenues for most pure plays in the single-digit millions, with most reporting operating losses. Share prices can swing far more than revenue. This is not a recommendation to buy or sell any stock.",
+      "why_it_matters": "Quantum stocks are highly speculative. Check revenue, losses and cash burn in filings instead of trusting headlines.",
+      "level": "intermediate",
+      "sources": [
+        {
+          "title": "Quantum computing stocks: what to know before you buy | Quantum365",
+          "url": "https://quantum365.io/quantum-computing-stocks"
+        },
+        {
+          "title": "McKinsey Quantum Technology Monitor 2026 (PDF)",
+          "url": "https://www.mckinsey.com/~/media/mckinsey/business%20functions/technology/our%20insights/mckinsey%20quantum%20technology%20monitor%202026%20a%20commercial%20tipping%20point/quantum-technology-monitor-2026.pdf"
+        }
+      ],
+      "last_checked": "2026-12-27"
+    },
+    {
+      "id": "q48",
+      "number": 48,
+      "category": "Quantum industry and opportunity map",
+      "title": "How to follow the field",
+      "one_liner": "Track primary sources: company research blogs, standards bodies, central-bank papers and arXiv.",
+      "explanation": "Quantum news moves fast and is often exaggerated. Reliable tracking starts with primary sources: research blogs and papers from companies such as Google and IBM, NIST for post-quantum standards, BIS papers on finance, and preprints on arXiv. Compare company roadmaps, such as IBM's plan for Starling in 2029, with delivered results. Watch logical-qubit counts and error rates rather than physical-qubit headlines, and look for independent replication or criticism of big claims.",
+      "why_it_matters": "Good information is an edge. Following primary sources helps you spot real progress and avoid hype-driven decisions.",
+      "level": "beginner",
+      "sources": [
+        {
+          "title": "Tracking progress on the path to IBM Quantum Starling | IBM Quantum Computing Blog",
+          "url": "https://www.ibm.com/quantum/blog/path-to-ibm-quantum-starling"
+        },
+        {
+          "title": "Post-Quantum Cryptography | NIST CSRC",
+          "url": "https://csrc.nist.gov/pqc-standardization"
+        },
+        {
+          "title": "Quantum-readiness for the financial system: a roadmap | BIS Paper 158",
+          "url": "https://www.bis.org/publ/bppdf/bispap158.htm"
+        }
+      ],
+      "last_checked": "2026-12-27"
+    },
+    {
+      "id": "q49",
+      "number": 49,
+      "category": "Quantum industry and opportunity map",
+      "title": "Careers and skills paths",
+      "one_liner": "Many quantum jobs do not need a PhD; engineering, software and technical skills count.",
+      "explanation": "A Chicago Quantum Exchange analysis of more than 5,000 quantum job postings found that for 2022 and 2023, 55% required only a bachelor's degree, an associate's degree or no degree, while about 31% required a PhD. Employers said curiosity and skills from other fields help people get hired. Useful skills include programming, electronics, cryogenics, lasers, software engineering and, increasingly, post-quantum security migration. Roles also exist in product, business and technical writing.",
+      "why_it_matters": "Quantum is a skills opportunity, not only an investment theme. Building skills can pay off even if the technology takes longer.",
+      "level": "beginner",
+      "sources": [
+        {
+          "title": "Fast-growing quantum tech industry has well-paid jobs - and most don't require a graduate degree | Chicago Quantum Exchange",
+          "url": "https://chicagoquantum.org/news/fast-growing-quantum-tech-industry-has-well-paid-jobs-and-most-dont-require-graduate-degree"
+        },
+        {
+          "title": "How to Land a Job in Quantum Computing | IEEE Spectrum",
+          "url": "https://spectrum.ieee.org/quantum-computing-jobs"
+        }
+      ],
+      "last_checked": "2026-12-27"
+    },
+    {
+      "id": "q50",
+      "number": 50,
+      "category": "Quantum industry and opportunity map",
+      "title": "Free learning resources",
+      "one_liner": "Free courses from IBM, Microsoft and PennyLane teach quantum computing hands-on.",
+      "explanation": "IBM Quantum Learning offers free modules and courses, including the university-level 'Understanding quantum information and computation' series by John Watrous, completed in May 2025. Qiskit is IBM's open-source SDK for building and running quantum circuits. Microsoft's Quantum Development Kit includes interactive lessons and exercises, and PennyLane offers free learning paths on quantum computing, quantum machine learning and quantum chemistry. Starting with Python and basic linear algebra makes these courses easier.",
+      "why_it_matters": "Free, high-quality education lowers the barrier to entry. Learning the basics helps you build tools, content and credibility in this field.",
+      "level": "beginner",
+      "sources": [
+        {
+          "title": "New IBM Quantum Learning Delivers Expanded Library of Open-Access Content | IBM",
+          "url": "https://www.ibm.com/quantum/blog/iql-migration"
+        },
+        {
+          "title": "Complete \"Understanding quantum information and computation\" series now on IBM Quantum Learning | IBM",
+          "url": "https://www.ibm.com/quantum/blog/understanding-quantum-information-and-computation"
+        },
+        {
+          "title": "Qiskit/qiskit - open-source SDK | GitHub",
+          "url": "https://github.com/Qiskit/qiskit"
+        }
+      ],
+      "last_checked": "2026-12-27"
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Qubit",
+      "definition": "The basic unit of quantum information; a superposition of 0 and 1 until measured."
+    },
+    {
+      "term": "Superposition",
+      "definition": "A combination of quantum states, described by amplitudes whose squared sizes give probabilities."
+    },
+    {
+      "term": "Entanglement",
+      "definition": "A shared quantum state of two or more particles that cannot be split into separate descriptions."
+    },
+    {
+      "term": "Interference",
+      "definition": "Amplitudes adding up or cancelling, which quantum algorithms use to boost correct answers."
+    },
+    {
+      "term": "Decoherence",
+      "definition": "Loss of quantum behavior when a system interacts with its environment."
+    },
+    {
+      "term": "Logical qubit",
+      "definition": "An error-corrected qubit built from many physical qubits."
+    },
+    {
+      "term": "Fault tolerance",
+      "definition": "Running long computations reliably while detecting and correcting errors along the way."
+    },
+    {
+      "term": "NISQ",
+      "definition": "Noisy Intermediate-Scale Quantum: today's noisy machines with tens to hundreds of qubits."
+    },
+    {
+      "term": "Quantum advantage",
+      "definition": "A quantum computer doing a task better than the best known classical method; claims are often disputed."
+    },
+    {
+      "term": "Shor's algorithm",
+      "definition": "A quantum algorithm that factors numbers and solves discrete logarithms efficiently, threatening RSA and ECC."
+    },
+    {
+      "term": "Post-quantum cryptography (PQC)",
+      "definition": "Cryptography designed to resist both classical and quantum attacks, such as NIST's ML-KEM and ML-DSA."
+    },
+    {
+      "term": "Harvest now, decrypt later",
+      "definition": "Storing encrypted data today to decrypt it once quantum computers are powerful enough."
+    },
+    {
+      "term": "Amplitude estimation",
+      "definition": "A quantum algorithm that estimates probabilities with a quadratic speed-up over classical sampling."
+    },
+    {
+      "term": "QAOA",
+      "definition": "Quantum Approximate Optimization Algorithm, a hybrid quantum-classical method for combinatorial optimization."
+    },
+    {
+      "term": "Volatility drag",
+      "definition": "The gap between average returns and compound growth caused by volatility."
+    },
+    {
+      "term": "Kelly criterion",
+      "definition": "A formula for sizing bets to maximize long-term growth of wealth."
+    }
+  ],
+  "learn_next": [
+    {
+      "title": "IBM Quantum Learning",
+      "url": "https://quantum.cloud.ibm.com/learning/modules",
+      "note": "Free modules and courses, from superposition to algorithms."
+    },
+    {
+      "title": "Basics of quantum information (IBM Quantum Learning)",
+      "url": "https://quantum.cloud.ibm.com/learning/courses/basics-of-quantum-information",
+      "note": "University-level course by John Watrous; start here for theory."
+    },
+    {
+      "title": "Qiskit open-source SDK (GitHub)",
+      "url": "https://github.com/Qiskit/qiskit",
+      "note": "Build and simulate quantum circuits in Python."
+    },
+    {
+      "title": "Microsoft Quantum Development Kit",
+      "url": "https://quantum.microsoft.com/en-us/tools/quantum-katas",
+      "note": "Interactive lessons and exercises, including the Quantum Katas."
+    },
+    {
+      "title": "PennyLane learning",
+      "url": "https://pennylane.ai/qml",
+      "note": "Free paths on quantum computing, quantum machine learning and chemistry."
+    },
+    {
+      "title": "NIST Post-Quantum Cryptography project",
+      "url": "https://csrc.nist.gov/pqc-standardization",
+      "note": "Official standards and migration information."
+    },
+    {
+      "title": "Investor.gov: Asset Allocation and Diversification",
+      "url": "https://www.investor.gov/introduction-investing/getting-started/asset-allocation",
+      "note": "Plain-English basics of risk, allocation and diversification."
+    }
+  ]
+}

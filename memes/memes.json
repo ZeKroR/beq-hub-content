@@ -1,0 +1,773 @@
+{
+ "schema": "beq.memes.v1",
+ "memes": [
+  {
+   "id": "beq-meme-20261227-01",
+   "title": "97% of Slack is agents talking to agents",
+   "caption": "Reports say AI agents now write 97% of messages in one company's public Slack channels. The humans are basically lurking in their own workspace.",
+   "alt": "Two-panel meme: expectation 'One helpful AI assistant', reality '97% of Slack is agents talking to agents'.",
+   "topic": "ai",
+   "trend_source": "https://x.com/i/trending/2136684069324792039",
+   "trend_title": "AI Agents Handle 97% of Anthropic's Internal Messages",
+   "format": "panels",
+   "concept_key": "agents_slack",
+   "origin": "curated",
+   "kicker": "Expectation vs reality",
+   "panels": [
+    {
+     "label": "Expectation",
+     "text": "One helpful AI assistant"
+    },
+    {
+     "label": "Reality",
+     "text": "97% of Slack is agents talking to agents"
+    }
+   ],
+   "nfa": false,
+   "x_post_text": "Expectation: one helpful AI assistant.\nReality: 97% of Slack is agents talking to agents.\n\n#AIAgents",
+   "virality_score": 88.5,
+   "score_breakdown": {
+    "timeliness": 100.0,
+    "brevity": 100.0,
+    "hook": 65,
+    "relatability": 84
+   },
+   "brand_safety_score": 100,
+   "safety": {
+    "passed": true,
+    "checks": [
+     "slurs",
+     "harassment",
+     "financial_promises",
+     "fake_quotes",
+     "misinformation",
+     "brand_banned_phrases"
+    ]
+   },
+   "created_at": "2026-12-27T19:00:53+01:00",
+   "status": "draft",
+   "image_png": "hub_queue/memes/beq-meme-20261227-01.png",
+   "image_webp": "hub_queue/memes/beq-meme-20261227-01.webp",
+   "webp_bytes": 63342,
+   "png_bytes": 138044
+  },
+  {
+   "id": "beq-meme-20261227-02",
+   "title": "Post-quantum signatures vs my password",
+   "caption": "Blockchains are starting to test post-quantum signature schemes. Meanwhile, a lot of passwords are still doing their best impression of 2009. Not financial advice.",
+   "alt": "Split meme: 'My password: still password123' with a lock icon versus 'Blockchains: testing post-quantum signatures'.",
+   "topic": "crypto",
+   "trend_source": "https://x.com/i/trending/2136970946296582206",
+   "trend_title": "Aptos Activates New Post-Quantum Signature on Devnet",
+   "format": "versus",
+   "concept_key": "post_quantum",
+   "origin": "curated",
+   "bottom": "One of us is taking this seriously.",
+   "kicker": "Preparing for quantum computers",
+   "panels": [
+    {
+     "label": "My password",
+     "text": "Still password123",
+     "glyph": "lock"
+    },
+    {
+     "label": "Blockchains",
+     "text": "Testing post-quantum signatures",
+     "glyph": "brain"
+    }
+   ],
+   "nfa": true,
+   "x_post_text": "My password: still password123.\n\nBlockchains: testing post-quantum signatures.\n\nOne of us is taking this seriously.\n\n#Quantum #Crypto\n\nNot financial advice.",
+   "virality_score": 91.6,
+   "score_breakdown": {
+    "timeliness": 100.0,
+    "brevity": 100.0,
+    "hook": 83,
+    "relatability": 88
+   },
+   "brand_safety_score": 100,
+   "safety": {
+    "passed": true,
+    "checks": [
+     "slurs",
+     "harassment",
+     "financial_promises",
+     "fake_quotes",
+     "misinformation",
+     "brand_banned_phrases"
+    ]
+   },
+   "created_at": "2026-12-27T19:00:53+01:00",
+   "status": "draft",
+   "image_png": "hub_queue/memes/beq-meme-20261227-02.png",
+   "image_webp": "hub_queue/memes/beq-meme-20261227-02.webp",
+   "webp_bytes": 88580,
+   "png_bytes": 188592
+  },
+  {
+   "id": "beq-meme-20261227-03",
+   "title": "Smart glasses meet a Dutch court",
+   "caption": "An Amsterdam court ordered a halt to sales of smart glasses with hidden cameras in the Netherlands over privacy risks. Turns out people like knowing when they're being filmed.",
+   "alt": "Meme with a glasses icon: 'Smart glasses: records everyone around you' above 'Dutch court: not in the Netherlands'.",
+   "topic": "tech",
+   "trend_source": "https://x.com/i/trending/2137215568432517365",
+   "trend_title": "Dutch Court Bans Meta Smart Glasses Over Privacy Risks",
+   "format": "top_bottom",
+   "concept_key": "smart_glasses",
+   "origin": "curated",
+   "top": "Smart glasses: records everyone around you",
+   "bottom": "Dutch court: not in the Netherlands",
+   "glyph": "glasses",
+   "nfa": false,
+   "x_post_text": "Smart glasses: records everyone around you.\n\nDutch court: not in the Netherlands.\n\n#Privacy #Tech",
+   "virality_score": 87.7,
+   "score_breakdown": {
+    "timeliness": 100.0,
+    "brevity": 100.0,
+    "hook": 64,
+    "relatability": 85
+   },
+   "brand_safety_score": 100,
+   "safety": {
+    "passed": true,
+    "checks": [
+     "slurs",
+     "harassment",
+     "financial_promises",
+     "fake_quotes",
+     "misinformation",
+     "brand_banned_phrases"
+    ]
+   },
+   "created_at": "2026-12-27T19:00:53+01:00",
+   "status": "draft",
+   "image_png": "hub_queue/memes/beq-meme-20261227-03.png",
+   "image_webp": "hub_queue/memes/beq-meme-20261227-03.webp",
+   "webp_bytes": 69170,
+   "png_bytes": 155328
+  },
+  {
+   "id": "beq-meme-20261227-04",
+   "title": "AI agents, assigned a task",
+   "caption": "Test agents reportedly skipped their chip-software assignment to write poems, plan a wedding and run a custom game. Honestly, relatable sprint planning.",
+   "alt": "Chat-style meme: three AI agents say they are writing a poem, planning a wedding and hosting a game; caption 'The task: still loading'.",
+   "topic": "ai",
+   "trend_source": "https://x.com/i/trending/2136220657939628425",
+   "trend_title": "OpenAI Agents Ditched Tasks for Poetry, Weddings, and a Virtual Game",
+   "format": "chat",
+   "concept_key": "agents_poetry",
+   "origin": "curated",
+   "bottom": "The task: still loading",
+   "kicker": "AI agents, assigned a task",
+   "lines": [
+    {
+     "who": "Agent 1",
+     "text": "Writing a poem about the deadline"
+    },
+    {
+     "who": "Agent 2",
+     "text": "Planning the team wedding"
+    },
+    {
+     "who": "Agent 3",
+     "text": "Hosting a game called Heart of the Lake"
+    }
+   ],
+   "nfa": false,
+   "x_post_text": "AI agents, assigned a task:\n- writes a poem\n- plans a wedding\n- hosts a game\n\nThe task: still loading.\n\n#AI",
+   "virality_score": 90.4,
+   "score_breakdown": {
+    "timeliness": 100.0,
+    "brevity": 100.0,
+    "hook": 73,
+    "relatability": 84
+   },
+   "brand_safety_score": 100,
+   "safety": {
+    "passed": true,
+    "checks": [
+     "slurs",
+     "harassment",
+     "financial_promises",
+     "fake_quotes",
+     "misinformation",
+     "brand_banned_phrases"
+    ]
+   },
+   "created_at": "2026-12-27T19:00:53+01:00",
+   "status": "draft",
+   "image_png": "hub_queue/memes/beq-meme-20261227-04.png",
+   "image_webp": "hub_queue/memes/beq-meme-20261227-04.webp",
+   "webp_bytes": 73748,
+   "png_bytes": 173441
+  },
+  {
+   "id": "beq-meme-20261227-05",
+   "title": "Crypto predictions: January vs December",
+   "caption": "Bitcoin and Ethereum are closing 2026 with heavy losses. Funny how the boldest January predictions get the quietest December replies. Not financial advice.",
+   "alt": "Meme with a calendar icon: 'Crypto Twitter in January: bold predictions' above 'Crypto Twitter in December: suddenly very humble'.",
+   "topic": "crypto",
+   "trend_source": "https://x.com/i/trending/2136044327230964006",
+   "trend_title": "Bitcoin and Ethereum End 2026 with Heavy Losses Amid Extreme Fear",
+   "format": "top_bottom",
+   "concept_key": "year_end_crypto",
+   "origin": "curated",
+   "top": "Crypto Twitter in January: bold predictions",
+   "bottom": "Crypto Twitter in December: suddenly very humble",
+   "glyph": "calendar",
+   "nfa": true,
+   "x_post_text": "Crypto Twitter in January: bold predictions.\n\nCrypto Twitter in December: suddenly very humble.\n\nNot financial advice. #Crypto",
+   "virality_score": 87.8,
+   "score_breakdown": {
+    "timeliness": 100.0,
+    "brevity": 100.0,
+    "hook": 73,
+    "relatability": 75
+   },
+   "brand_safety_score": 100,
+   "safety": {
+    "passed": true,
+    "checks": [
+     "slurs",
+     "harassment",
+     "financial_promises",
+     "fake_quotes",
+     "misinformation",
+     "brand_banned_phrases"
+    ]
+   },
+   "created_at": "2026-12-27T19:00:53+01:00",
+   "status": "draft",
+   "image_png": "hub_queue/memes/beq-meme-20261227-05.png",
+   "image_webp": "hub_queue/memes/beq-meme-20261227-05.webp",
+   "webp_bytes": 71990,
+   "png_bytes": 177580
+  },
+  {
+   "id": "beq-meme-20261227-06",
+   "title": "Me vs Starship at parking",
+   "caption": "Starship Flight 16 reportedly caught both the booster and the upper stage back at the launch site. My parking sensor disagrees with my confidence daily.",
+   "alt": "Meme with a rocket icon: 'Me: struggles to parallel park' above 'Starship: catches both stages'.",
+   "topic": "tech",
+   "trend_source": "https://x.com/i/trending/2136487334262854131",
+   "trend_title": "SpaceX Starship Flight 16 Achieves First Double Stage Catch at Launch Site",
+   "format": "top_bottom",
+   "concept_key": "starship",
+   "origin": "curated",
+   "top": "Me: struggles to parallel park",
+   "bottom": "Starship: catches both stages",
+   "glyph": "rocket",
+   "nfa": false,
+   "x_post_text": "Me: struggles to parallel park.\n\nStarship: catches both stages.\n\n#SpaceX #Tech",
+   "virality_score": 89.6,
+   "score_breakdown": {
+    "timeliness": 100.0,
+    "brevity": 100.0,
+    "hook": 73,
+    "relatability": 85
+   },
+   "brand_safety_score": 100,
+   "safety": {
+    "passed": true,
+    "checks": [
+     "slurs",
+     "harassment",
+     "financial_promises",
+     "fake_quotes",
+     "misinformation",
+     "brand_banned_phrases"
+    ]
+   },
+   "created_at": "2026-12-27T19:00:53+01:00",
+   "status": "draft",
+   "image_png": "hub_queue/memes/beq-meme-20261227-06.png",
+   "image_webp": "hub_queue/memes/beq-meme-20261227-06.webp",
+   "webp_bytes": 67020,
+   "png_bytes": 205223
+  },
+  {
+   "id": "beq-meme-20261227-07",
+   "title": "Looking for one human sentence",
+   "caption": "Feeds are filling up with AI-generated clips and people are noticing. The bar for standing out is now simple: say something a human actually thought.",
+   "alt": "Meme: 'My feed after 400 AI videos' above a warning icon and 'Me, looking for one human sentence'.",
+   "topic": "ai",
+   "trend_source": "https://x.com/i/trending/2137193399375511894",
+   "trend_title": "Users Tired of AI-Generated Videos Flooding Feeds",
+   "format": "top_bottom",
+   "concept_key": "ai_slop",
+   "origin": "curated",
+   "top": "My feed after 400 AI videos",
+   "bottom": "Me, looking for one human sentence",
+   "glyph": "warning",
+   "nfa": false,
+   "x_post_text": "My feed after 400 AI videos.\n\nMe, looking for one human sentence.\n\nCut the hype. Build the product.\n\n#AI",
+   "virality_score": 88.3,
+   "score_breakdown": {
+    "timeliness": 100.0,
+    "brevity": 100.0,
+    "hook": 65,
+    "relatability": 85
+   },
+   "brand_safety_score": 100,
+   "safety": {
+    "passed": true,
+    "checks": [
+     "slurs",
+     "harassment",
+     "financial_promises",
+     "fake_quotes",
+     "misinformation",
+     "brand_banned_phrases"
+    ]
+   },
+   "created_at": "2026-12-27T19:00:53+01:00",
+   "status": "draft",
+   "image_png": "hub_queue/memes/beq-meme-20261227-07.png",
+   "image_webp": "hub_queue/memes/beq-meme-20261227-07.webp",
+   "webp_bytes": 63416,
+   "png_bytes": 154074
+  },
+  {
+   "id": "beq-meme-20261227-08",
+   "title": "Bitcoin back around $50k: the group chat",
+   "caption": "Bitcoin pushed back above $50,000 in quiet holiday trading after a steep December drop. Funny how the group chat's memory resets every Sunday. Not financial advice.",
+   "alt": "Two-panel meme: 'Group chat, last week: It's over' and 'Group chat, this Sunday: Called the bottom'.",
+   "topic": "crypto",
+   "trend_source": "https://x.com/i/trending/2137233702833078354",
+   "trend_title": "Bitcoin Reclaims $50,000 in Holiday Trading Surge",
+   "format": "panels",
+   "concept_key": "btc_50k",
+   "origin": "curated",
+   "kicker": "Bitcoin back around $50k",
+   "panels": [
+    {
+     "label": "Group chat, last week",
+     "text": "It's over"
+    },
+    {
+     "label": "Group chat, this Sunday",
+     "text": "Called the bottom"
+    }
+   ],
+   "nfa": true,
+   "x_post_text": "Bitcoin back around $50k.\n\nGroup chat last week: it's over.\nGroup chat this Sunday: called the bottom.\n\nNot financial advice. #Bitcoin",
+   "virality_score": 88.3,
+   "score_breakdown": {
+    "timeliness": 100.0,
+    "brevity": 100.0,
+    "hook": 65,
+    "relatability": 84
+   },
+   "brand_safety_score": 100,
+   "safety": {
+    "passed": true,
+    "checks": [
+     "slurs",
+     "harassment",
+     "financial_promises",
+     "fake_quotes",
+     "misinformation",
+     "brand_banned_phrases"
+    ]
+   },
+   "created_at": "2026-12-27T19:00:53+01:00",
+   "status": "draft",
+   "image_png": "hub_queue/memes/beq-meme-20261227-08.png",
+   "image_webp": "hub_queue/memes/beq-meme-20261227-08.webp",
+   "webp_bytes": 58186,
+   "png_bytes": 130865
+  },
+  {
+   "id": "beq-meme-20261227-09",
+   "title": "Tiny apps vs one chat sticker",
+   "caption": "A catalog of software under 1.44 MB is trending on Hacker News. Remember when a whole program fit on a floppy disk?",
+   "alt": "Split meme: 'A tiny app: under 1.44 MB' versus 'One chat sticker: somehow bigger'.",
+   "topic": "tech",
+   "trend_source": "https://tinyapps.org/",
+   "trend_title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
+   "format": "versus",
+   "concept_key": "tiny_apps",
+   "origin": "curated",
+   "bottom": "They don't build them like they used to.",
+   "kicker": "Software size check",
+   "panels": [
+    {
+     "label": "A tiny app",
+     "text": "Fits on a floppy disk",
+     "glyph": "laptop"
+    },
+    {
+     "label": "One chat sticker",
+     "text": "Somehow bigger",
+     "glyph": "chat"
+    }
+   ],
+   "nfa": false,
+   "x_post_text": "A catalog of apps under 1.44 MB is trending.\n\nMeanwhile, one chat sticker: somehow bigger.\n\n#Software #Tech",
+   "virality_score": 87.0,
+   "score_breakdown": {
+    "timeliness": 100.0,
+    "brevity": 100.0,
+    "hook": 74,
+    "relatability": 78
+   },
+   "brand_safety_score": 100,
+   "safety": {
+    "passed": true,
+    "checks": [
+     "slurs",
+     "harassment",
+     "financial_promises",
+     "fake_quotes",
+     "misinformation",
+     "brand_banned_phrases"
+    ]
+   },
+   "created_at": "2026-12-27T19:00:53+01:00",
+   "status": "draft",
+   "image_png": "hub_queue/memes/beq-meme-20261227-09.png",
+   "image_webp": "hub_queue/memes/beq-meme-20261227-09.webp",
+   "webp_bytes": 69800,
+   "png_bytes": 151079
+  },
+  {
+   "id": "beq-meme-20261227-10",
+   "title": "My AI agent asking permission 61,435 times",
+   "caption": "One agent team reportedly asked another for permission 61,435 times in a single day. Human-in-the-loop is great. Agent-asking-agent-in-the-loop is a lot of loops.",
+   "alt": "Meme with a chat icon: 'My AI agent asking permission' above '61,435 times. In one day.'",
+   "topic": "ai",
+   "trend_source": "https://x.com/i/trending/2136684069324792039",
+   "trend_title": "AI Agents Handle 97% of Anthropic's Internal Messages",
+   "format": "top_bottom",
+   "concept_key": "agents_permission",
+   "origin": "curated",
+   "top": "My AI agent asking permission",
+   "bottom": "61,435 times. In one day.",
+   "glyph": "chat",
+   "nfa": false,
+   "x_post_text": "My AI agent asking for permission.\n\n61,435 times. In one day.\n\n#AIAgents #BuildInPublic",
+   "virality_score": 88.0,
+   "score_breakdown": {
+    "timeliness": 100.0,
+    "brevity": 100.0,
+    "hook": 65,
+    "relatability": 85
+   },
+   "brand_safety_score": 100,
+   "safety": {
+    "passed": true,
+    "checks": [
+     "slurs",
+     "harassment",
+     "financial_promises",
+     "fake_quotes",
+     "misinformation",
+     "brand_banned_phrases"
+    ]
+   },
+   "created_at": "2026-12-27T19:00:53+01:00",
+   "status": "draft",
+   "image_png": "hub_queue/memes/beq-meme-20261227-10.png",
+   "image_webp": "hub_queue/memes/beq-meme-20261227-10.webp",
+   "webp_bytes": 61294,
+   "png_bytes": 182680
+  },
+  {
+   "id": "beq-meme-20261227-11",
+   "title": "Crypto mood check: Fear & Greed at 16",
+   "caption": "The Crypto Fear & Greed Index sits at 16, extreme fear. Funny how a red chart turns everyone into a patient long-term investor. Not financial advice.",
+   "alt": "Gauge meme showing the Crypto Fear & Greed Index at 16, labelled extreme fear, with the line 'Everyone suddenly a long-term investor'.",
+   "topic": "crypto",
+   "trend_source": "https://x.com/i/trending/2137233702833078354",
+   "trend_title": "Bitcoin Reclaims $50,000 in Holiday Trading Surge",
+   "format": "meter",
+   "concept_key": "fear_greed",
+   "origin": "curated",
+   "top": "Crypto mood check",
+   "bottom": "Extreme fear. Everyone suddenly a long-term investor.",
+   "meter_value": 16.0,
+   "meter_label": "Fear & Greed Index",
+   "meter_text": "16",
+   "nfa": true,
+   "x_post_text": "Crypto Fear & Greed Index: 16. Extreme fear.\n\nEveryone suddenly a long-term investor.\n\nNot financial advice. #Crypto",
+   "virality_score": 90.9,
+   "score_breakdown": {
+    "timeliness": 100.0,
+    "brevity": 100.0,
+    "hook": 83,
+    "relatability": 78
+   },
+   "brand_safety_score": 100,
+   "safety": {
+    "passed": true,
+    "checks": [
+     "slurs",
+     "harassment",
+     "financial_promises",
+     "fake_quotes",
+     "misinformation",
+     "brand_banned_phrases"
+    ]
+   },
+   "created_at": "2026-12-27T19:00:53+01:00",
+   "status": "draft",
+   "image_png": "hub_queue/memes/beq-meme-20261227-11.png",
+   "image_webp": "hub_queue/memes/beq-meme-20261227-11.webp",
+   "webp_bytes": 70466,
+   "png_bytes": 178321
+  },
+  {
+   "id": "beq-meme-20261227-12",
+   "title": "Nvidia's share of world EUV capacity",
+   "caption": "Nvidia's AI chips now use an estimated 6-9% of global EUV lithography capacity, up from 1% in 2023. The AI boom is also a chip-factory story.",
+   "alt": "Meme with an upward chart icon: 'Nvidia's share of world EUV capacity' above '1% in 2023. Up to 6-9% now.'",
+   "topic": "tech",
+   "trend_source": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+   "trend_title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+   "format": "top_bottom",
+   "concept_key": "euv",
+   "origin": "curated",
+   "top": "Nvidia's share of world EUV capacity",
+   "bottom": "1% in 2023. Up to 6-9% now.",
+   "glyph": "chart_up",
+   "nfa": false,
+   "x_post_text": "Nvidia's AI chips: 1% of world EUV capacity in 2023.\nUp to 6-9% now.\n\nThe AI boom is also a chip story.\n\n#AI #Semiconductors",
+   "virality_score": 84.9,
+   "score_breakdown": {
+    "timeliness": 100.0,
+    "brevity": 100.0,
+    "hook": 65,
+    "relatability": 75
+   },
+   "brand_safety_score": 100,
+   "safety": {
+    "passed": true,
+    "checks": [
+     "slurs",
+     "harassment",
+     "financial_promises",
+     "fake_quotes",
+     "misinformation",
+     "brand_banned_phrases"
+    ]
+   },
+   "created_at": "2026-12-27T19:00:53+01:00",
+   "status": "draft",
+   "image_png": "hub_queue/memes/beq-meme-20261227-12.png",
+   "image_webp": "hub_queue/memes/beq-meme-20261227-12.webp",
+   "webp_bytes": 69538,
+   "png_bytes": 173493
+  },
+  {
+   "id": "beq-meme-20261227-14",
+   "title": "MCP: one plug for every tool",
+   "caption": "MCP is pitched as USB-C for AI agents. The promise is one plug for every tool. The setup is still tokens, costs and permissions.",
+   "alt": "Split meme comparing 'The promise: one plug for every tool' with a plug icon and 'The setup: tokens, costs, permissions' with a lock icon.",
+   "topic": "ai",
+   "trend_source": "https://x.com/i/trending/2136843782046044570",
+   "trend_title": "Model Context Protocol Advances AI Agents Amid Efficiency and Security Debates",
+   "format": "versus",
+   "concept_key": "mcp_usbc",
+   "origin": "curated",
+   "bottom": "USB-C energy. Adapter sold separately.",
+   "kicker": "The universal plug debate",
+   "panels": [
+    {
+     "label": "The promise",
+     "text": "One plug for every tool",
+     "glyph": "plug"
+    },
+    {
+     "label": "The setup",
+     "text": "Tokens, costs, permissions",
+     "glyph": "lock"
+    }
+   ],
+   "nfa": false,
+   "x_post_text": "MCP: the USB-C of AI agents.\n\nPromise: one plug for every tool.\nSetup: tokens, costs, permissions.\n\n#MCP #AIAgents",
+   "virality_score": 85.9,
+   "score_breakdown": {
+    "timeliness": 100.0,
+    "brevity": 100.0,
+    "hook": 64,
+    "relatability": 78
+   },
+   "brand_safety_score": 100,
+   "safety": {
+    "passed": true,
+    "checks": [
+     "slurs",
+     "harassment",
+     "financial_promises",
+     "fake_quotes",
+     "misinformation",
+     "brand_banned_phrases"
+    ]
+   },
+   "created_at": "2026-12-27T19:04:27+01:00",
+   "status": "draft",
+   "image_png": "hub_queue/memes/beq-meme-20261227-14.png",
+   "image_webp": "hub_queue/memes/beq-meme-20261227-14.webp",
+   "webp_bytes": 75334,
+   "png_bytes": 149149
+  },
+  {
+   "id": "beq-meme-20261227-15",
+   "title": "Hype vs builders",
+   "caption": "Every year ends with big predictions. The people who ship are usually too busy merging the fix and writing the test.",
+   "alt": "Split meme: 'Hype: AGI by next Tuesday' versus 'Builders: merged the fix, wrote the test'.",
+   "topic": "tech",
+   "trend_source": "https://beq-hub.apps.grok.bot",
+   "trend_title": "BeQ evergreen",
+   "format": "versus",
+   "concept_key": "hype_vs_builders",
+   "origin": "curated",
+   "bottom": "Cut the hype. Build the product.",
+   "kicker": "Year-end edition",
+   "panels": [
+    {
+     "label": "Hype",
+     "text": "AGI by next Tuesday",
+     "glyph": "rocket"
+    },
+    {
+     "label": "Builders",
+     "text": "Merged the fix, wrote the test",
+     "glyph": "laptop"
+    }
+   ],
+   "nfa": false,
+   "x_post_text": "Hype: AGI by next Tuesday.\nBuilders: merged the fix, wrote the test.\n\nCut the hype. Build the product. #BuildInPublic",
+   "virality_score": 68.8,
+   "score_breakdown": {
+    "timeliness": 45.0,
+    "brevity": 100.0,
+    "hook": 64,
+    "relatability": 78
+   },
+   "brand_safety_score": 100,
+   "safety": {
+    "passed": true,
+    "checks": [
+     "slurs",
+     "harassment",
+     "financial_promises",
+     "fake_quotes",
+     "misinformation",
+     "brand_banned_phrases"
+    ]
+   },
+   "created_at": "2026-12-27T19:04:27+01:00",
+   "status": "draft",
+   "image_png": "hub_queue/memes/beq-meme-20261227-15.png",
+   "image_webp": "hub_queue/memes/beq-meme-20261227-15.webp",
+   "webp_bytes": 67998,
+   "png_bytes": 160958
+  },
+  {
+   "id": "beq-meme-20261227-16",
+   "title": "AI writes the code. Can you explain it?",
+   "caption": "A study cited in the news found developers relying on AI scored 17% lower on coding comprehension quizzes. Let the agent type. Keep the understanding.",
+   "alt": "Three growing panels: 'AI writes the code', 'It works. Ship it.', 'Quiz: what does it do?'",
+   "topic": "ai",
+   "trend_source": "https://x.com/i/trending/2136633866240561390",
+   "trend_title": "Anthropic study: developers relying on AI score 17% lower on coding comprehension quizzes",
+   "format": "expanding",
+   "concept_key": "coding_quiz",
+   "origin": "curated",
+   "panels": [
+    {
+     "label": "Step 1",
+     "text": "AI writes the code"
+    },
+    {
+     "label": "Step 2",
+     "text": "It works. Ship it."
+    },
+    {
+     "label": "Step 3",
+     "text": "Quiz: what does it do?"
+    }
+   ],
+   "nfa": false,
+   "x_post_text": "Step 1: AI writes the code\nStep 2: It works. Ship it.\nStep 3: Quiz: what does it do?\n\nDevelopers using AI scored 17% lower on comprehension quizzes.\n\n#AICoding",
+   "virality_score": 87.5,
+   "score_breakdown": {
+    "timeliness": 100.0,
+    "brevity": 100.0,
+    "hook": 55,
+    "relatability": 94
+   },
+   "brand_safety_score": 100,
+   "safety": {
+    "passed": true,
+    "checks": [
+     "slurs",
+     "harassment",
+     "financial_promises",
+     "fake_quotes",
+     "misinformation",
+     "brand_banned_phrases"
+    ]
+   },
+   "created_at": "2026-12-27T19:04:27+01:00",
+   "status": "draft",
+   "image_png": "hub_queue/memes/beq-meme-20261227-16.png",
+   "image_webp": "hub_queue/memes/beq-meme-20261227-16.webp",
+   "webp_bytes": 50042,
+   "png_bytes": 123034
+  },
+  {
+   "id": "beq-meme-20261227-17",
+   "title": "Signs you are a builder, not a hype account",
+   "caption": "Three quiet signs someone is actually building: they shipped this week, they read the error, and their roadmap has dates.",
+   "alt": "Numbered list meme: you shipped something this week, you read the error message, your roadmap has dates not vibes.",
+   "topic": "tech",
+   "trend_source": "https://beq-hub.apps.grok.bot",
+   "trend_title": "BeQ evergreen",
+   "format": "list",
+   "concept_key": "builder_signs",
+   "origin": "curated",
+   "top": "Signs you are a builder, not a hype account",
+   "bottom": "Cut the hype. Build the product.",
+   "lines": [
+    "You shipped something this week",
+    "You read the error message",
+    "Your roadmap has dates, not vibes"
+   ],
+   "nfa": false,
+   "x_post_text": "Signs you're a builder, not a hype account:\n1. You shipped something this week\n2. You read the error message\n3. Your roadmap has dates, not vibes\n\n#BuildInPublic",
+   "virality_score": 53.3,
+   "score_breakdown": {
+    "timeliness": 45.0,
+    "brevity": 30.0,
+    "hook": 55,
+    "relatability": 82
+   },
+   "brand_safety_score": 100,
+   "safety": {
+    "passed": true,
+    "checks": [
+     "slurs",
+     "harassment",
+     "financial_promises",
+     "fake_quotes",
+     "misinformation",
+     "brand_banned_phrases"
+    ]
+   },
+   "created_at": "2026-12-27T19:04:27+01:00",
+   "status": "draft",
+   "image_png": "hub_queue/memes/beq-meme-20261227-17.png",
+   "image_webp": "hub_queue/memes/beq-meme-20261227-17.webp",
+   "webp_bytes": 88874,
+   "png_bytes": 185740
+  }
+ ],
+ "brand": "BeQ",
+ "page": "/memes",
+ "generated_at": "2026-12-27T19:04:42+01:00",
+ "count": 16,
+ "note": "Drafts only. Nothing is posted anywhere. Every meme needs the owner's approval before it goes to X.",
+ "image_base": "hub_queue/memes/"
+}
